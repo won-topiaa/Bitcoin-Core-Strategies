@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02T08:55:23+00:00",
+ "fetched": "2026-12-02T15:37:06+00:00",
  "sources_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -9,12 +9,20 @@
  "sources_failed": [],
  "items": [
   {
-   "title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
+   "title": "Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-under-60000-rate-hike",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-01T20:54:59+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% The bitcoin price held near $60,500 on Tuesday afternoon as Treasury yields climbed above 5% after strong jobs data, while Strategy, Coinbase and bitcoin miners rallied. This post Bitcoin Price Holds Nea…",
-   "score": 3.4473
+   "published": "2026-12-02T13:37:02+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow The bitcoin price slipped back under $60,000 on Wednesday morning as Treasury yields held above 5% and traders added to bets on a Fed rate hike next week. This post Bitcoin Price Slips Under $60,000 as…",
+   "score": 3.8861
+  },
+  {
+   "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+   "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+   "source": "CoinDesk",
+   "published": "2026-12-02T11:45:51+00:00",
+   "summary": "",
+   "score": 2.8376
   },
   {
    "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
@@ -22,7 +30,31 @@
    "source": "Cointelegraph",
    "published": "2026-12-02T08:32:09+00:00",
    "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
-   "score": 2.9833
+   "score": 2.7083
+  },
+  {
+   "title": "CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases",
+   "url": "https://bitcoinmagazine.com/markets/coinshares-2027-outlook-bitcoin",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-02T15:15:00+00:00",
+   "summary": "Bitcoin Magazine CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases CoinShares' 2027 outlook expects bitcoin to trade broadly between $60,000 and $90,000 until inflation clearly falls, with Fed cuts or renewed whale buying needed to bring all-time hi…",
+   "score": 2.626
+  },
+  {
+   "title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-01T20:54:59+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% The bitcoin price held near $60,500 on Tuesday afternoon as Treasury yields climbed above 5% after strong jobs data, while Strategy, Coinbase and bitcoin miners rallied. This post Bitcoin Price Holds Nea…",
+   "score": 2.003
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-02T13:50:25+00:00",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "score": 1.7154
   },
   {
    "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
@@ -30,15 +62,7 @@
    "source": "CoinDesk",
    "published": "2026-12-01T12:22:36+00:00",
    "summary": "",
-   "score": 2.2298
-  },
-  {
-   "title": "Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC",
-   "url": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-01T02:50:00+00:00",
-   "summary": "Bitcoin Magazine Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC Binance moved the last 7,500 BTC in its SAFU emergency fund to its own treasury and replaced it with 500 million USDC, citing a regulatory requirement nine months after converting the fund to bit…",
-   "score": 1.9168
+   "score": 1.6194
   },
   {
    "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
@@ -46,7 +70,15 @@
    "source": "Decrypt",
    "published": "2026-11-30T20:26:02+00:00",
    "summary": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.",
-   "score": 1.7713
+   "score": 1.608
+  },
+  {
+   "title": "Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading",
+   "url": "https://bitcoinmagazine.com/news/malaysia-bitcoin-etf-debut-thin-trading",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-02T14:01:00+00:00",
+   "summary": "Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading Halogen's Shariah Bitcoin ETF closed its Bursa Malaysia debut at RM4.22, up 2.4% from its reference price, as just 79,700 ringgit units traded. This post Malaysia’s First Spot Bitcoin ETF Clo…",
+   "score": 1.5009
   },
   {
    "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
@@ -54,7 +86,7 @@
    "source": "CoinDesk",
    "published": "2026-12-01T11:43:15+00:00",
    "summary": "",
-   "score": 1.767
+   "score": 1.2833
   },
   {
    "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
@@ -62,39 +94,23 @@
    "source": "Cointelegraph",
    "published": "2026-12-01T08:49:40+00:00",
    "summary": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end.",
-   "score": 1.6947
+   "score": 1.2308
   },
   {
-   "title": "Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9",
-   "url": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-01T15:40:35+00:00",
-   "summary": "Bitcoin Magazine Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9 The Abu Dhabi Securities Exchange will list Grayscale's spot bitcoin ETF, GBTC, from Dec. 9 during Abu Dhabi Finance Week, with Grayscale's Ethereum Staking ETF also cleared to list. This post Ab…",
-   "score": 1.4967
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+   "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-02T06:00:00+00:00",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "score": 1.3498
+   "published": "2026-12-02T09:51:47+00:00",
+   "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
+   "score": 0.9423
   },
   {
-   "title": "Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts",
-   "url": "https://bitcoinmagazine.com/news/japan-bitcoin-etfs-nisa-excluded",
+   "title": "Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC",
+   "url": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-01T13:45:00+00:00",
-   "summary": "Bitcoin Magazine Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts Japan's government and ruling parties plan to keep crypto ETFs, expected to launch in 2028, out of the country's tax-free NISA investment program, Nikkei reported. This post Japan Plans to Keep Bitco…",
-   "score": 1.1645
-  },
-  {
-   "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-   "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-   "source": "CoinDesk",
-   "published": "2026-11-30T15:25:16+00:00",
-   "summary": "",
-   "score": 1.0544
+   "published": "2026-12-01T02:50:00+00:00",
+   "summary": "Bitcoin Magazine Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC Binance moved the last 7,500 BTC in its SAFU emergency fund to its own treasury and replaced it with 500 million USDC, citing a regulatory requirement nine months after converting the fund to bit…",
+   "score": 0.891
   },
   {
    "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
@@ -102,31 +118,39 @@
    "source": "Decrypt",
    "published": "2026-11-29T17:01:02+00:00",
    "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
-   "score": 0.9537
+   "score": 0.8658
   },
   {
-   "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-   "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-01T12:47:02+00:00",
-   "summary": "Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.",
-   "score": 0.8422
+   "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+   "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+   "source": "CoinDesk",
+   "published": "2026-11-30T15:25:16+00:00",
+   "summary": "",
+   "score": 0.7658
   },
   {
-   "title": "Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
-   "url": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday",
+   "title": "Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9",
+   "url": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc",
    "source": "Bitcoin Magazine",
-   "published": "2026-11-30T17:45:00+00:00",
-   "summary": "Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault Halogen Capital lists Malaysia’s first spot bitcoin ETF on Bursa Malaysia Wednesday, a Shariah-certified fund with BitGo custody and a 0.84% fee that opens bitcoin to…",
-   "score": 0.6979
+   "published": "2026-12-01T15:40:35+00:00",
+   "summary": "Bitcoin Magazine Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9 The Abu Dhabi Securities Exchange will list Grayscale's spot bitcoin ETF, GBTC, from Dec. 9 during Abu Dhabi Finance Week, with Grayscale's Ethereum Staking ETF also cleared to list. This post Ab…",
+   "score": 0.6957
   },
   {
-   "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
-   "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+   "url": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-11-30T09:09:56+00:00",
-   "summary": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
-   "score": 0.6166
+   "published": "2026-12-02T11:05:55+00:00",
+   "summary": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
+   "score": 0.6907
+  },
+  {
+   "title": "Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts",
+   "url": "https://bitcoinmagazine.com/news/japan-bitcoin-etfs-nisa-excluded",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-01T13:45:00+00:00",
+   "summary": "Bitcoin Magazine Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts Japan's government and ruling parties plan to keep crypto ETFs, expected to launch in 2028, out of the country's tax-free NISA investment program, Nikkei reported. This post Japan Plans to Keep Bitco…",
+   "score": 0.5413
   },
   {
    "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
@@ -134,31 +158,39 @@
    "source": "Decrypt",
    "published": "2026-11-30T13:37:59+00:00",
    "summary": "MSCI is removing Strategy's shares from its benchmarks after Monday's close, which could squeeze a key source of its Bitcoin funding.",
-   "score": 0.548
+   "score": 0.4975
   },
   {
-   "title": "American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites",
-   "url": "https://bitcoinmagazine.com/news/american-bitcoin-460-million-hut-8",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-01T14:25:00+00:00",
-   "summary": "Bitcoin Magazine American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites American Bitcoin will receive up to about $460 million from majority owner Hut 8 to move its miners off four sites, as Hut 8 signs a $7.2 billion AI data center lease. This post American Bitcoi…",
-   "score": 0.5017
-  },
-  {
-   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-   "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-   "source": "CoinDesk",
-   "published": "2026-12-02T07:03:17+00:00",
-   "summary": "",
-   "score": 0.4984
-  },
-  {
-   "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-   "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+   "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-11-30T13:21:58+00:00",
-   "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase.",
-   "score": 0.4892
+   "published": "2026-12-01T12:47:02+00:00",
+   "summary": "Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.",
+   "score": 0.4893
+  },
+  {
+   "title": "Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs",
+   "url": "https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-02T14:14:00+00:00",
+   "summary": "Bitcoin Magazine Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs The permitting bill headed to President Trump requires bitcoin miners, AI data centers and other computing sites to pay the full cost of the grid power and infrastructure the…",
+   "score": 0.4111
+  },
+  {
+   "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+   "url": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+   "source": "CoinDesk",
+   "published": "2026-12-02T13:09:40+00:00",
+   "summary": "",
+   "score": 0.3953
+  },
+  {
+   "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+   "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-11-30T09:09:56+00:00",
+   "summary": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
+   "score": 0.3582
   },
   {
    "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
@@ -166,47 +198,31 @@
    "source": "Decrypt",
    "published": "2026-12-01T14:01:03+00:00",
    "summary": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.",
-   "score": 0.3897
+   "score": 0.3538
   },
   {
-   "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-   "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+   "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+   "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
    "source": "CoinDesk",
-   "published": "2026-12-02T05:16:57+00:00",
+   "published": "2026-12-02T12:33:53+00:00",
    "summary": "",
-   "score": 0.3886
+   "score": 0.3135
   },
   {
-   "title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook",
-   "url": "https://bitcoinmagazine.com/videos/matt-dines-bitcoin-and-the-dollar-squeeze-bitcoins-2027-outlook",
+   "title": "Binance Serves Court Order to Bitcoin Hackers Through 23,444 Tiny Payments",
+   "url": "https://bitcoinmagazine.com/news/binance-court-order-bitcoin-hackers",
    "source": "Bitcoin Magazine",
-   "published": "2026-11-30T18:33:13+00:00",
-   "summary": "▶ Bitcoin Magazine Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook Markets are pricing another Fed hike on December 9, and Matt Dines says the reason isn't inflation. This post Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook first appe…",
-   "score": 0.3766
+   "published": "2026-12-02T13:30:00+00:00",
+   "summary": "Bitcoin Magazine Binance Serves Court Order to Bitcoin Hackers Through 23,444 Tiny Payments Lawyers for Binance used tiny bitcoin payments carrying an on-chain message to serve an Abu Dhabi court's $6.5 billion freezing order on more than 23,000 addresses tied to the October hac…",
+   "score": 0.2929
   },
   {
-   "title": "Mercado Bitcoin restores more trading services after $49M hack",
-   "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+   "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-11-30T22:37:43+00:00",
-   "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
-   "score": 0.3195
-  },
-  {
-   "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-   "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-   "source": "CoinDesk",
-   "published": "2026-12-02T04:49:30+00:00",
-   "summary": "",
-   "score": 0.3089
-  },
-  {
-   "title": "Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-01T13:23:57+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit The bitcoin price climbed back near $61,000 on Tuesday as Strategy shares jumped in premarket trading after the company's removal from MSCI indexes took effect. This post Bitcoin Price Cl…",
-   "score": 0.2531
+   "published": "2026-11-30T13:21:58+00:00",
+   "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase.",
+   "score": 0.2842
   },
   {
    "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
@@ -214,23 +230,31 @@
    "source": "Decrypt",
    "published": "2026-11-30T23:26:02+00:00",
    "summary": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.",
-   "score": 0.2525
+   "score": 0.2293
   },
   {
-   "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
-   "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
-   "source": "CoinDesk",
-   "published": "2026-11-30T12:37:47+00:00",
-   "summary": "",
-   "score": 0.2212
+   "title": "Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
+   "url": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday",
+   "source": "Bitcoin Magazine",
+   "published": "2026-11-30T17:45:00+00:00",
+   "summary": "Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault Halogen Capital lists Malaysia’s first spot bitcoin ETF on Bursa Malaysia Wednesday, a Shariah-certified fund with BitGo custody and a 0.84% fee that opens bitcoin to…",
+   "score": 0.2076
   },
   {
-   "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
-   "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Mercado Bitcoin restores more trading services after $49M hack",
+   "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-11-30T17:12:32+00:00",
-   "summary": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday.",
-   "score": 0.2127
+   "published": "2026-11-30T22:37:43+00:00",
+   "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
+   "score": 0.1856
+  },
+  {
+   "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+   "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+   "source": "CoinDesk",
+   "published": "2026-12-02T05:16:57+00:00",
+   "summary": "",
+   "score": 0.1806
   },
   {
    "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
@@ -238,23 +262,23 @@
    "source": "Decrypt",
    "published": "2026-11-30T18:48:50+00:00",
    "summary": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.",
-   "score": 0.189
+   "score": 0.1716
   },
   {
-   "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
-   "url": "https://bitcoinmagazine.com/videos/bitcoin-santa-claus-rally-or-coal-for-christmas",
+   "title": "American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites",
+   "url": "https://bitcoinmagazine.com/news/american-bitcoin-460-million-hut-8",
    "source": "Bitcoin Magazine",
-   "published": "2026-11-30T19:15:26+00:00",
-   "summary": "▶ Bitcoin Magazine Bitcoin: Santa Claus Rally, or Coal for Christmas? Will Santa bring a Bitcoin rally this year? This post Bitcoin: Santa Claus Rally, or Coal for Christmas? first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "score": 0.1753
+   "published": "2026-12-01T14:25:00+00:00",
+   "summary": "Bitcoin Magazine American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites American Bitcoin will receive up to about $460 million from majority owner Hut 8 to move its miners off four sites, as Hut 8 signs a $7.2 billion AI data center lease. This post American Bitcoi…",
+   "score": 0.1492
   },
   {
-   "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-   "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+   "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+   "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
    "source": "CoinDesk",
-   "published": "2026-12-01T12:55:42+00:00",
+   "published": "2026-12-02T04:49:30+00:00",
    "summary": "",
-   "score": 0.1571
+   "score": 0.1436
   },
   {
    "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
@@ -262,23 +286,31 @@
    "source": "Decrypt",
    "published": "2026-11-30T16:36:27+00:00",
    "summary": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.",
-   "score": 0.1465
+   "score": 0.133
   },
   {
-   "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
-   "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
-   "source": "CoinDesk",
-   "published": "2026-12-01T12:51:11+00:00",
-   "summary": "",
-   "score": 0.1256
+   "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+   "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-11-30T17:12:32+00:00",
+   "summary": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday.",
+   "score": 0.1236
   },
   {
-   "title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI",
-   "url": "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin",
+   "title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook",
+   "url": "https://bitcoinmagazine.com/videos/matt-dines-bitcoin-and-the-dollar-squeeze-bitcoins-2027-outlook",
    "source": "Bitcoin Magazine",
-   "published": "2026-11-30T14:04:03+00:00",
-   "summary": "Bitcoin Magazine Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI Strategy bought 1,195 bitcoin and spent $227 million buying back STRC on the day MSCI drops it from its indexes. This post Strategy (MSTR) Adds 1,195 Bitcoin and Buys…",
-   "score": 0.1157
+   "published": "2026-11-30T18:33:13+00:00",
+   "summary": "▶ Bitcoin Magazine Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook Markets are pricing another Fed hike on December 9, and Matt Dines says the reason isn't inflation. This post Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook first appe…",
+   "score": 0.112
+  },
+  {
+   "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+   "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+   "source": "CoinDesk",
+   "published": "2026-11-30T12:37:47+00:00",
+   "summary": "",
+   "score": 0.1028
   },
   {
    "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
@@ -286,47 +318,15 @@
    "source": "Decrypt",
    "published": "2026-11-30T12:42:26+00:00",
    "summary": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
-   "score": 0.1107
+   "score": 0.1005
   },
   {
-   "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
-   "url": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
-   "source": "CoinDesk",
-   "published": "2026-12-01T12:29:12+00:00",
-   "summary": "",
-   "score": 0.0999
-  },
-  {
-   "title": "Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen”",
-   "url": "https://bitcoinmagazine.com/videos/chris-kline-bitcoin-inflow-from-retirement-accounts-could-be-unlike-anything-weve-ever-seen",
+   "title": "Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-01T21:00:01+00:00",
-   "summary": "▶ Bitcoin Magazine Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen” Alternative assets in 401(k)s are now under White House review, and Bitcoin IRA co-founder Chris Kline says it could change everything for Bitcoin demand. This post…",
-   "score": 0.0904
-  },
-  {
-   "title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
-   "url": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-11-27T11:14:28+00:00",
-   "summary": "The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%.",
-   "score": 0.0859
-  },
-  {
-   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-   "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-   "source": "CoinDesk",
-   "published": "2026-12-01T06:35:42+00:00",
-   "summary": "",
-   "score": 0.0734
-  },
-  {
-   "title": "Worst November since 2018: Three things to know in Bitcoin this week",
-   "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-11-30T10:19:57+00:00",
-   "summary": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week.",
-   "score": 0.0685
+   "published": "2026-12-01T13:23:57+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit The bitcoin price climbed back near $61,000 on Tuesday as Strategy shares jumped in premarket trading after the company's removal from MSCI indexes took effect. This post Bitcoin Price Cl…",
+   "score": 0.0753
   }
  ]
 }
