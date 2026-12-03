@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03T13:18:20+00:00",
+ "fetched": "2026-12-03T18:05:26+00:00",
  "sources_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -14,31 +14,39 @@
    "source": "Decrypt",
    "published": "2026-12-02T17:06:03+00:00",
    "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
-   "score": 4.9298
+   "score": 4.6007
   },
   {
-   "title": "Strategy Stock Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes",
+   "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+   "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+   "source": "CoinDesk",
+   "published": "2026-12-03T14:32:11+00:00",
+   "summary": "",
+   "score": 4.3699
+  },
+  {
+   "title": "Bitcoin Miners Squeezed as Hashprice Sinks Nearly 30% as Bitcoin Crashes and Difficulty Cut Nears",
+   "url": "https://bitcoinmagazine.com/news/bitcoin-miners-hashprice-difficulty-cut",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-03T13:25:00+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Miners Squeezed as Hashprice Sinks Nearly 30% as Bitcoin Crashes and Difficulty Cut Nears Bitcoin's crash pushed hashprice down nearly 30% in a month, while MARA, Core Scientific and CleanSpark took on billions in new secured debt to build power and AI b…",
+   "score": 3.552
+  },
+  {
+   "title": "Strategy Stock (MSTR) Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes",
    "url": "https://bitcoinmagazine.com/news/strategy-stock-plunges-18-bitcoin-crash",
    "source": "Bitcoin Magazine",
    "published": "2026-12-03T12:55:28+00:00",
-   "summary": "Bitcoin Magazine Strategy Stock Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes Strategy shares fell about 18% in premarket trading Thursday to a new 52-week low as bitcoin's crash left the company's 852,500 BTC worth roughly $20 billion less than it paid. This post St…",
-   "score": 3.3813
+   "summary": "Bitcoin Magazine Strategy Stock (MSTR) Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes Strategy shares fell about 18% in premarket trading Thursday to a new 52-week low as bitcoin's crash left the company's 852,500 BTC worth roughly $20 billion less than it paid. This…",
+   "score": 2.5245
   },
   {
-   "title": "Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-under-60000-rate-hike",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-02T13:37:02+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow The bitcoin price slipped back under $60,000 on Wednesday morning as Treasury yields held above 5% and traders added to bets on a Fed rate hike next week. This post Bitcoin Price Slips Under $60,000 as…",
-   "score": 2.2729
-  },
-  {
-   "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-   "source": "CoinDesk",
-   "published": "2026-12-03T05:45:09+00:00",
-   "summary": "",
-   "score": 2.2417
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-03T13:15:52+00:00",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "score": 2.0519
   },
   {
    "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
@@ -46,7 +54,23 @@
    "source": "Decrypt",
    "published": "2026-12-03T10:12:22+00:00",
    "summary": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.",
-   "score": 2.1419
+   "score": 1.9989
+  },
+  {
+   "title": "Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-under-60000-rate-hike",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-02T13:37:02+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow The bitcoin price slipped back under $60,000 on Wednesday morning as Treasury yields held above 5% and traders added to bets on a Fed rate hike next week. This post Bitcoin Price Slips Under $60,000 as…",
+   "score": 1.697
+  },
+  {
+   "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+   "source": "CoinDesk",
+   "published": "2026-12-03T05:45:09+00:00",
+   "summary": "",
+   "score": 1.6736
   },
   {
    "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
@@ -54,31 +78,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-02T08:32:09+00:00",
    "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
-   "score": 1.9801
-  },
-  {
-   "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-   "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-   "source": "CoinDesk",
-   "published": "2026-12-02T11:45:51+00:00",
-   "summary": "",
-   "score": 1.6597
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-03T06:00:00+00:00",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "score": 1.5838
-  },
-  {
-   "title": "CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases",
-   "url": "https://bitcoinmagazine.com/markets/coinshares-2027-outlook-bitcoin",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-02T15:15:00+00:00",
-   "summary": "Bitcoin Magazine CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases CoinShares' 2027 outlook expects bitcoin to trade broadly between $60,000 and $90,000 until inflation clearly falls, with Fed cuts or renewed whale buying needed to bring all-time hi…",
-   "score": 1.5359
+   "score": 1.4783
   },
   {
    "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
@@ -86,7 +86,15 @@
    "source": "Decrypt",
    "published": "2026-12-02T21:16:04+00:00",
    "summary": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin.",
-   "score": 1.5231
+   "score": 1.4214
+  },
+  {
+   "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+   "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+   "source": "CoinDesk",
+   "published": "2026-12-02T11:45:51+00:00",
+   "summary": "",
+   "score": 1.2391
   },
   {
    "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
@@ -94,39 +102,31 @@
    "source": "Cointelegraph",
    "published": "2026-12-02T19:54:42+00:00",
    "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
-   "score": 1.2446
+   "score": 1.1615
   },
   {
-   "title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
+   "title": "CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases",
+   "url": "https://bitcoinmagazine.com/markets/coinshares-2027-outlook-bitcoin",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-01T20:54:59+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% The bitcoin price held near $60,500 on Tuesday afternoon as Treasury yields climbed above 5% after strong jobs data, while Strategy, Coinbase and bitcoin miners rallied. This post Bitcoin Price Holds Nea…",
-   "score": 1.1715
+   "published": "2026-12-02T15:15:00+00:00",
+   "summary": "Bitcoin Magazine CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases CoinShares' 2027 outlook expects bitcoin to trade broadly between $60,000 and $90,000 until inflation clearly falls, with Fed cuts or renewed whale buying needed to bring all-time hi…",
+   "score": 1.1467
   },
   {
-   "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
-   "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
-   "source": "CoinDesk",
-   "published": "2026-12-01T12:22:36+00:00",
-   "summary": "",
-   "score": 0.9472
+   "title": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade",
+   "url": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-03T16:50:49+00:00",
+   "summary": "Bitcoin Magazine Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade Cloudflare pulled its post-quantum deadline forward two years as Michael Saylor said no practical attack on bitcoin's cryptography has been shown, while bitcoin's own fix remains in draft.…",
+   "score": 0.8851
   },
   {
-   "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+   "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
    "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "published": "2026-12-03T11:23:21+00:00",
-   "summary": "Whale Alert flagged 13 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.",
-   "score": 0.8964
-  },
-  {
-   "title": "Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading",
-   "url": "https://bitcoinmagazine.com/news/malaysia-bitcoin-etf-debut-thin-trading",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-02T14:01:00+00:00",
-   "summary": "Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading Halogen's Shariah Bitcoin ETF closed its Bursa Malaysia debut at RM4.22, up 2.4% from its reference price, as just 79,700 ringgit units traded. This post Malaysia’s First Spot Bitcoin ETF Clo…",
-   "score": 0.8779
+   "summary": "Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.",
+   "score": 0.8366
   },
   {
    "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
@@ -134,7 +134,23 @@
    "source": "Decrypt",
    "published": "2026-12-02T17:36:03+00:00",
    "summary": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
-   "score": 0.7704
+   "score": 0.719
+  },
+  {
+   "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+   "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
+   "source": "CoinDesk",
+   "published": "2026-12-01T12:22:36+00:00",
+   "summary": "",
+   "score": 0.7072
+  },
+  {
+   "title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-01T20:54:59+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5% The bitcoin price held near $60,500 on Tuesday afternoon as Treasury yields climbed above 5% after strong jobs data, while Strategy, Coinbase and bitcoin miners rallied. This post Bitcoin Price Holds Nea…",
+   "score": 0.6997
   },
   {
    "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
@@ -142,7 +158,7 @@
    "source": "CoinDesk",
    "published": "2026-12-01T11:43:15+00:00",
    "summary": "",
-   "score": 0.7506
+   "score": 0.5604
   },
   {
    "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
@@ -150,15 +166,15 @@
    "source": "Cointelegraph",
    "published": "2026-12-02T22:04:48+00:00",
    "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
-   "score": 0.5918
+   "score": 0.5523
   },
   {
-   "title": "Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC",
-   "url": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap",
+   "title": "Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading",
+   "url": "https://bitcoinmagazine.com/news/malaysia-bitcoin-etf-debut-thin-trading",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-01T02:50:00+00:00",
-   "summary": "Bitcoin Magazine Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC Binance moved the last 7,500 BTC in its SAFU emergency fund to its own treasury and replaced it with 500 million USDC, citing a regulatory requirement nine months after converting the fund to bit…",
-   "score": 0.5211
+   "published": "2026-12-02T14:01:00+00:00",
+   "summary": "Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Closes Debut Up 2.4% on Thin Trading Halogen's Shariah Bitcoin ETF closed its Bursa Malaysia debut at RM4.22, up 2.4% from its reference price, as just 79,700 ringgit units traded. This post Malaysia’s First Spot Bitcoin ETF Clo…",
+   "score": 0.5243
   },
   {
    "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
@@ -166,7 +182,7 @@
    "source": "Decrypt",
    "published": "2026-11-30T20:26:02+00:00",
    "summary": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.",
-   "score": 0.4815
+   "score": 0.4494
   },
   {
    "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
@@ -174,7 +190,15 @@
    "source": "Cointelegraph",
    "published": "2026-12-01T08:49:40+00:00",
    "summary": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end.",
-   "score": 0.4607
+   "score": 0.43
+  },
+  {
+   "title": "GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million",
+   "url": "https://bitcoinmagazine.com/news/gomining-buys-texas-bitcoin-mine",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-03T14:45:00+00:00",
+   "summary": "Bitcoin Magazine GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million GoMining bought the 17 MW Caprock bitcoin mining site in Reeves County, Texas, for $7 million, its first company-owned facility and the first step in a plan to own 300 MW of U.S. capacity. Th…",
+   "score": 0.3997
   },
   {
    "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
@@ -182,15 +206,7 @@
    "source": "CoinDesk",
    "published": "2026-11-30T15:25:16+00:00",
    "summary": "",
-   "score": 0.4479
-  },
-  {
-   "title": "Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9",
-   "url": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-01T15:40:35+00:00",
-   "summary": "Bitcoin Magazine Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9 The Abu Dhabi Securities Exchange will list Grayscale's spot bitcoin ETF, GBTC, from Dec. 9 during Abu Dhabi Finance Week, with Grayscale's Ethereum Staking ETF also cleared to list. This post Ab…",
-   "score": 0.4069
+   "score": 0.3344
   },
   {
    "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
@@ -198,31 +214,31 @@
    "source": "Cointelegraph",
    "published": "2026-12-02T09:51:47+00:00",
    "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
-   "score": 0.3527
+   "score": 0.3292
   },
   {
-   "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-   "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
-   "source": "CoinDesk",
-   "published": "2026-12-03T12:38:49+00:00",
-   "summary": "",
-   "score": 0.3246
-  },
-  {
-   "title": "Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts",
-   "url": "https://bitcoinmagazine.com/news/japan-bitcoin-etfs-nisa-excluded",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-01T13:45:00+00:00",
-   "summary": "Bitcoin Magazine Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts Japan's government and ruling parties plan to keep crypto ETFs, expected to launch in 2028, out of the country's tax-free NISA investment program, Nikkei reported. This post Japan Plans to Keep Bitco…",
-   "score": 0.3166
-  },
-  {
-   "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-   "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+   "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+   "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
    "source": "Decrypt",
-   "published": "2026-11-29T17:01:02+00:00",
-   "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
-   "score": 0.2593
+   "published": "2026-12-03T16:58:47+00:00",
+   "summary": "Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate at levels not seen since the FTX collapse.",
+   "score": 0.3225
+  },
+  {
+   "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+   "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+   "source": "CoinDesk",
+   "published": "2026-12-03T17:03:38+00:00",
+   "summary": "",
+   "score": 0.2583
+  },
+  {
+   "title": "Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears",
+   "url": "https://bitcoinmagazine.com/markets/cybersecurity-stocks-jump-bitcoin-sinks-quantum",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-03T13:30:00+00:00",
+   "summary": "Bitcoin Magazine Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears Cybersecurity and quantum computing stocks rallied in premarket trading Thursday while bitcoin, Strategy and Coinbase sank, after the NSA and eight tech giants urged a fast move to post-quant…",
+   "score": 0.2512
   },
   {
    "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
@@ -230,39 +246,31 @@
    "source": "Cointelegraph",
    "published": "2026-12-02T11:05:55+00:00",
    "summary": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
-   "score": 0.2586
+   "score": 0.2413
   },
   {
-   "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+   "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+   "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
    "source": "CoinDesk",
-   "published": "2026-12-03T11:48:26+00:00",
+   "published": "2026-12-03T15:26:36+00:00",
    "summary": "",
-   "score": 0.2565
+   "score": 0.2018
   },
   {
-   "title": "Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin",
-   "url": "https://bitcoinmagazine.com/videos/redstones-marcin-kazmierczak-wall-st-moving-on-chain-starts-with-bitcoin",
+   "title": "Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC",
+   "url": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-02T22:09:30+00:00",
-   "summary": "▶ Bitcoin Magazine Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin DTCC, BlackRock and Nasdaq are all moving assets on-chain. This post Redstone’s Marcin Kaźmierczak: Wall St. Moving On-Chain Starts With Bitcoin first appeared on Bitcoin Magazine and…",
-   "score": 0.2427
+   "published": "2026-12-01T02:50:00+00:00",
+   "summary": "Bitcoin Magazine Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC Binance moved the last 7,500 BTC in its SAFU emergency fund to its own treasury and replaced it with 500 million USDC, citing a regulatory requirement nine months after converting the fund to bit…",
+   "score": 0.1992
   },
   {
-   "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-   "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-   "source": "CoinDesk",
-   "published": "2026-12-03T10:27:34+00:00",
-   "summary": "",
-   "score": 0.2013
-  },
-  {
-   "title": "Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs",
-   "url": "https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-02T14:14:00+00:00",
-   "summary": "Bitcoin Magazine Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs The permitting bill headed to President Trump requires bitcoin miners, AI data centers and other computing sites to pay the full cost of the grid power and infrastructure the…",
-   "score": 0.1924
+   "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+   "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+   "source": "Decrypt",
+   "published": "2026-11-29T17:01:02+00:00",
+   "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
+   "score": 0.1936
   },
   {
    "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
@@ -270,23 +278,23 @@
    "source": "Cointelegraph",
    "published": "2026-12-01T12:47:02+00:00",
    "summary": "Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.",
-   "score": 0.1832
+   "score": 0.1709
   },
   {
-   "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-   "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
-   "source": "Decrypt",
-   "published": "2026-11-30T13:37:59+00:00",
-   "summary": "MSCI is removing Strategy's shares from its benchmarks after Monday's close, which could squeeze a key source of its Bitcoin funding.",
-   "score": 0.149
-  },
-  {
-   "title": "Binance Serves Court Order to Bitcoin Hackers Through 23,444 Tiny Payments",
-   "url": "https://bitcoinmagazine.com/news/binance-court-order-bitcoin-hackers",
+   "title": "Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9",
+   "url": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-02T13:30:00+00:00",
-   "summary": "Bitcoin Magazine Binance Serves Court Order to Bitcoin Hackers Through 23,444 Tiny Payments Lawyers for Binance used tiny bitcoin payments carrying an on-chain message to serve an Abu Dhabi court's $6.5 billion freezing order on more than 23,000 addresses tied to the October hac…",
-   "score": 0.137
+   "published": "2026-12-01T15:40:35+00:00",
+   "summary": "Bitcoin Magazine Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9 The Abu Dhabi Securities Exchange will list Grayscale's spot bitcoin ETF, GBTC, from Dec. 9 during Abu Dhabi Finance Week, with Grayscale's Ethereum Staking ETF also cleared to list. This post Ab…",
+   "score": 0.1555
+  },
+  {
+   "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+   "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+   "source": "CoinDesk",
+   "published": "2026-12-03T12:38:49+00:00",
+   "summary": "",
+   "score": 0.1551
   },
   {
    "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
@@ -294,39 +302,31 @@
    "source": "Cointelegraph",
    "published": "2026-11-30T09:09:56+00:00",
    "summary": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
-   "score": 0.1341
+   "score": 0.1251
   },
   {
-   "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
-   "url": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+   "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
    "source": "CoinDesk",
-   "published": "2026-12-02T13:09:40+00:00",
+   "published": "2026-12-03T11:48:26+00:00",
    "summary": "",
-   "score": 0.1184
+   "score": 0.1226
   },
   {
-   "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-   "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-11-30T13:21:58+00:00",
-   "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase.",
-   "score": 0.1064
-  },
-  {
-   "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-   "url": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
-   "source": "Decrypt",
-   "published": "2026-12-01T14:01:03+00:00",
-   "summary": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.",
-   "score": 0.1059
-  },
-  {
-   "title": "Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
-   "url": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday",
+   "title": "Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts",
+   "url": "https://bitcoinmagazine.com/news/japan-bitcoin-etfs-nisa-excluded",
    "source": "Bitcoin Magazine",
-   "published": "2026-11-30T17:45:00+00:00",
-   "summary": "Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault Halogen Capital lists Malaysia’s first spot bitcoin ETF on Bursa Malaysia Wednesday, a Shariah-certified fund with BitGo custody and a 0.84% fee that opens bitcoin to…",
-   "score": 0.0971
+   "published": "2026-12-01T13:45:00+00:00",
+   "summary": "Bitcoin Magazine Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts Japan's government and ruling parties plan to keep crypto ETFs, expected to launch in 2028, out of the country's tax-free NISA investment program, Nikkei reported. This post Japan Plans to Keep Bitco…",
+   "score": 0.121
+  },
+  {
+   "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+   "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+   "source": "Decrypt",
+   "published": "2026-11-30T13:37:59+00:00",
+   "summary": "MSCI is removing Strategy's shares from its benchmarks after Monday's close, which could squeeze a key source of its Bitcoin funding.",
+   "score": 0.1112
   }
  ]
 }
