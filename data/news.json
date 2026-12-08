@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T16:54:34+00:00",
+ "fetched": "2026-12-08T05:39:49+00:00",
  "sources_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -9,12 +9,20 @@
  "sources_failed": [],
  "items": [
   {
+   "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+   "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-07T21:21:48+00:00",
+   "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
+   "score": 3.9917
+  },
+  {
    "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
    "url": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
    "source": "Decrypt",
    "published": "2026-12-07T16:46:02+00:00",
    "summary": "Bitcoin recovered from a near-three-year low as AI developers downplayed cryptographic risks, but record market fear and a looming Federal Reserve rate hike threaten to derail the cryptocurrency's tentative rebound.",
-   "score": 4.2912
+   "score": 3.5693
   },
   {
    "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
@@ -22,7 +30,23 @@
    "source": "Cointelegraph",
    "published": "2026-12-07T08:40:22+00:00",
    "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
-   "score": 4.2617
+   "score": 2.8359
+  },
+  {
+   "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+   "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+   "source": "CoinDesk",
+   "published": "2026-12-08T05:21:11+00:00",
+   "summary": "",
+   "score": 2.7875
+  },
+  {
+   "title": "Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff",
+   "url": "https://bitcoinmagazine.com/videos/peter-tchir-strategys-strc-showing-stress-after-quantum-selloff",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-07T21:30:23+00:00",
+   "summary": "▶ Bitcoin Magazine Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff After Bitcoin's biggest liquidation on record, Peter Tchir of Academy Securities says digital asset treasury companies are \"a bit of a problem\" because they're leveraged to the trade. This post…",
+   "score": 2.7555
   },
   {
    "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
@@ -30,15 +54,23 @@
    "source": "Decrypt",
    "published": "2026-12-07T13:51:41+00:00",
    "summary": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
-   "score": 3.2919
+   "score": 2.7381
   },
   {
-   "title": "H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool",
-   "url": "https://bitcoinmagazine.com/news/h100-loses-92-8-bitcoin-in-deribit",
+   "title": "Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot",
+   "url": "https://bitcoinmagazine.com/videos/danielle-dimartino-booth-freezing-credit-could-force-a-2019-style-fed-pivot",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-07T15:15:00+00:00",
-   "summary": "Bitcoin Magazine H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool H100 Group lost a preliminary 92.8 BTC and $845,000 when Deribit force-closed positions in its newly launched active trading pool during Friday's crash, and its board has mo…",
-   "score": 2.7337
+   "published": "2026-12-07T23:30:08+00:00",
+   "summary": "▶ Bitcoin Magazine Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot Former Fed insider Danielle DiMartino Booth says the most important headline for Fed policymakers right now is that \"it looks like the credit markets are freezing. This post Danielle…",
+   "score": 1.8297
+  },
+  {
+   "title": "Bitcoin treasury firms split on strategy amid market downturn",
+   "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-07T22:18:21+00:00",
+   "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
+   "score": 1.784
   },
   {
    "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
@@ -46,7 +78,23 @@
    "source": "CoinDesk",
    "published": "2026-12-07T12:27:04+00:00",
    "summary": "",
-   "score": 2.6254
+   "score": 1.747
+  },
+  {
+   "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+   "url": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+   "source": "Decrypt",
+   "published": "2026-12-07T18:16:03+00:00",
+   "summary": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.",
+   "score": 1.5201
+  },
+  {
+   "title": "H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool",
+   "url": "https://bitcoinmagazine.com/news/h100-loses-92-8-bitcoin-in-deribit",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-07T15:15:00+00:00",
+   "summary": "Bitcoin Magazine H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool H100 Group lost a preliminary 92.8 BTC and $845,000 when Deribit force-closed positions in its newly launched active trading pool during Friday's crash, and its board has mo…",
+   "score": 1.4553
   },
   {
    "title": "Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot",
@@ -54,7 +102,15 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-07T13:55:00+00:00",
    "summary": "Bitcoin Magazine Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot Strive bought 758 bitcoin for about $34.6 million, including 667.85 BTC at $44,920 after Friday's crash, lifting its holdings to 44,210 BTC. This post Strive (ASST) Buys 758 Bitcoi…",
-   "score": 2.1453
+   "score": 1.142
+  },
+  {
+   "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+   "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+   "source": "Decrypt",
+   "published": "2026-12-07T22:31:03+00:00",
+   "summary": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
+   "score": 0.9236
   },
   {
    "title": "Here’s what happened in crypto today",
@@ -62,15 +118,23 @@
    "source": "Cointelegraph",
    "published": "2026-12-07T14:10:09+00:00",
    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "score": 1.6917
+   "score": 0.9006
   },
   {
-   "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-   "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-07T11:38:28+00:00",
-   "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
-   "score": 1.1862
+   "title": "Rob Hamilton: Why Freezing Satoshi’s Coins Would be a Mistake",
+   "url": "https://bitcoinmagazine.com/videos/rob-hamilton-why-freezing-satoshis-coins-would-be-a-mistake",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-07T20:15:01+00:00",
+   "summary": "▶ Bitcoin Magazine Rob Hamilton: Why Freezing Satoshi’s Coins Would be a Mistake AnchorWatch CEO Rob Hamilton joins BMTV to game out how Bitcoin's post-quantum upgrade could unfold, from the \"fog of war\" around recent NSA and frontier AI lab warnings to the mining-economics game…",
+   "score": 0.7151
+  },
+  {
+   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+   "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+   "source": "Decrypt",
+   "published": "2026-12-07T19:33:43+00:00",
+   "summary": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.",
+   "score": 0.708
   },
   {
    "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
@@ -78,7 +142,23 @@
    "source": "CoinDesk",
    "published": "2026-12-06T16:31:23+00:00",
    "summary": "",
-   "score": 1.0126
+   "score": 0.6738
+  },
+  {
+   "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+   "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-07T11:38:28+00:00",
+   "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
+   "score": 0.6315
+  },
+  {
+   "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+   "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+   "source": "CoinDesk",
+   "published": "2026-12-08T01:27:08+00:00",
+   "summary": "",
+   "score": 0.4818
   },
   {
    "title": "BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures",
@@ -86,15 +166,7 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-07T15:23:36+00:00",
    "summary": "Bitcoin Magazine BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures The Bitcoin Security Consortium, whose nine members include BlackRock, Coinbase, Fidelity Digital Assets and Strategy, said Monday it will fund, review and test the post-quantu…",
-   "score": 1.0018
-  },
-  {
-   "title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
-   "url": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-04T17:18:36+00:00",
-   "summary": "Bitcoin Magazine Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000 Crypto stocks fell for a second day as Strategy hit a fresh low, Strive extended its plunge and an AI selloff dragged down bitcoin miners. This post Strategy (MSTR), Strive (ASST) Sl…",
-   "score": 0.8011
+   "score": 0.4267
   },
   {
    "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
@@ -102,15 +174,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-07T13:29:45+00:00",
    "summary": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.",
-   "score": 0.7798
-  },
-  {
-   "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-   "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
-   "source": "Decrypt",
-   "published": "2026-12-02T17:06:03+00:00",
-   "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
-   "score": 0.7488
+   "score": 0.4151
   },
   {
    "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
@@ -118,23 +182,23 @@
    "source": "CoinDesk",
    "published": "2026-12-03T14:32:11+00:00",
    "summary": "",
-   "score": 0.7112
+   "score": 0.3786
   },
   {
-   "title": "Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC",
-   "url": "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270",
+   "title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
+   "url": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-07T13:36:39+00:00",
-   "summary": "Bitcoin Magazine Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC Strategy (MSTR) bought 500 bitcoin for $24.1 million last week. This post Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC first appeared on Bitcoin Magazine and is written by Mic…",
-   "score": 0.6249
+   "published": "2026-12-04T17:18:36+00:00",
+   "summary": "Bitcoin Magazine Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000 Crypto stocks fell for a second day as Strategy hit a fresh low, Strive extended its plunge and an AI selloff dragged down bitcoin miners. This post Strategy (MSTR), Strive (ASST) Sl…",
+   "score": 0.3412
   },
   {
-   "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-   "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+   "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+   "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
    "source": "Decrypt",
-   "published": "2026-12-04T20:06:06+00:00",
-   "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
-   "score": 0.5687
+   "published": "2026-12-02T17:06:03+00:00",
+   "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
+   "score": 0.3189
   },
   {
    "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
@@ -142,7 +206,15 @@
    "source": "CoinDesk",
    "published": "2026-12-04T20:22:40+00:00",
    "summary": "",
-   "score": 0.5329
+   "score": 0.2837
+  },
+  {
+   "title": "Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC",
+   "url": "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-07T13:36:39+00:00",
+   "summary": "Bitcoin Magazine Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC Strategy (MSTR) bought 500 bitcoin for $24.1 million last week. This post Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC first appeared on Bitcoin Magazine and is written by Mic…",
+   "score": 0.2661
   },
   {
    "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
@@ -150,7 +222,23 @@
    "source": "Cointelegraph",
    "published": "2026-12-04T10:54:21+00:00",
    "summary": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
-   "score": 0.478
+   "score": 0.2545
+  },
+  {
+   "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+   "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+   "source": "Decrypt",
+   "published": "2026-12-04T20:06:06+00:00",
+   "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
+   "score": 0.2422
+  },
+  {
+   "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
+   "url": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
+   "source": "CoinDesk",
+   "published": "2026-12-07T18:23:11+00:00",
+   "summary": "",
+   "score": 0.2227
   },
   {
    "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
@@ -158,7 +246,7 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-06T18:00:00+00:00",
    "summary": "Bitcoin Magazine ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears The \"Rich Dad Poor Dad\" author said he sold all his crypto after being told AI could hack it, weeks after saying he was waiting to buy more bitcoin. This post ‘Rich Dad Poor Dad’ Author Rober…",
-   "score": 0.4708
+   "score": 0.2005
   },
   {
    "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
@@ -166,7 +254,7 @@
    "source": "Decrypt",
    "published": "2026-12-04T18:44:59+00:00",
    "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-   "score": 0.4164
+   "score": 0.1773
   },
   {
    "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
@@ -174,23 +262,7 @@
    "source": "CoinDesk",
    "published": "2026-12-07T16:47:27+00:00",
    "summary": "",
-   "score": 0.4089
-  },
-  {
-   "title": "Bitcoin’s extreme moves probably aren't going away. Here's why it matters",
-   "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
-   "source": "CoinDesk",
-   "published": "2026-12-07T16:04:35+00:00",
-   "summary": "",
-   "score": 0.3238
-  },
-  {
-   "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-   "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-   "source": "Decrypt",
-   "published": "2026-12-04T15:45:42+00:00",
-   "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
-   "score": 0.3191
+   "score": 0.1741
   },
   {
    "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
@@ -198,7 +270,23 @@
    "source": "Cointelegraph",
    "published": "2026-12-04T22:46:06+00:00",
    "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-   "score": 0.3152
+   "score": 0.1678
+  },
+  {
+   "title": "Bitcoin’s extreme moves probably aren't going away. Here's why it matters",
+   "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
+   "source": "CoinDesk",
+   "published": "2026-12-07T16:04:35+00:00",
+   "summary": "",
+   "score": 0.1379
+  },
+  {
+   "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+   "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+   "source": "Decrypt",
+   "published": "2026-12-04T15:45:42+00:00",
+   "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
+   "score": 0.1359
   },
   {
    "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
@@ -206,7 +294,7 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-05T01:29:51+00:00",
    "summary": "Bitcoin Magazine Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour The bitcoin price plunged about 13% in roughly 35 minutes on Friday evening, briefly falling toward $42,000 as a liquidation cascade hit a market already reeling from quantum fears. This post Bi…",
-   "score": 0.2938
+   "score": 0.1251
   },
   {
    "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
@@ -214,23 +302,7 @@
    "source": "CoinDesk",
    "published": "2026-12-04T16:40:07+00:00",
    "summary": "",
-   "score": 0.2586
-  },
-  {
-   "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-   "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-   "source": "Decrypt",
-   "published": "2026-12-04T12:27:35+00:00",
-   "summary": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows.",
-   "score": 0.2173
-  },
-  {
-   "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-   "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-   "source": "CoinDesk",
-   "published": "2026-12-04T23:59:34+00:00",
-   "summary": "",
-   "score": 0.2053
+   "score": 0.1101
   },
   {
    "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
@@ -238,95 +310,23 @@
    "source": "Cointelegraph",
    "published": "2026-12-03T22:27:13+00:00",
    "summary": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
-   "score": 0.1988
+   "score": 0.1058
   },
   {
-   "title": "Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-50000-test-jobs-report",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-04T13:26:57+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000 The bitcoin price held near $51,800 on Friday morning after testing $50,000 overnight, as traders weighed record capitulation, an AI stock selloff and the November jobs report. This post Bitcoin Pr…",
-   "score": 0.1975
+   "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+   "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+   "source": "Decrypt",
+   "published": "2026-12-04T12:27:35+00:00",
+   "summary": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows.",
+   "score": 0.0925
   },
   {
-   "title": "Live updates: Bitcoin buoyed by hopes for quantum-resistant plan",
-   "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+   "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+   "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
    "source": "CoinDesk",
-   "published": "2026-12-07T11:49:40+00:00",
+   "published": "2026-12-04T23:59:34+00:00",
    "summary": "",
-   "score": 0.1559
-  },
-  {
-   "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
-   "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
-   "source": "Decrypt",
-   "published": "2026-12-03T20:36:28+00:00",
-   "summary": "Zakura’s proposed “Bonsai” signature scheme, which developers reached broad consensus to deploy in December, sent ZEC up 17% even as Bitcoin plunged to a multi-year low on the same quantum fears.",
-   "score": 0.1549
-  },
-  {
-   "title": "Bitcoin Miners Squeezed as Hashprice Sinks Nearly 30% as Bitcoin Crashes and Difficulty Cut Nears",
-   "url": "https://bitcoinmagazine.com/news/bitcoin-miners-hashprice-difficulty-cut",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-03T13:25:00+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Miners Squeezed as Hashprice Sinks Nearly 30% as Bitcoin Crashes and Difficulty Cut Nears Bitcoin's crash pushed hashprice down nearly 30% in a month, while MARA, Core Scientific and CleanSpark took on billions in new secured debt to build power and AI b…",
-   "score": 0.1515
-  },
-  {
-   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-   "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-04T20:15:03+00:00",
-   "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
-   "score": 0.1401
-  },
-  {
-   "title": "Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears",
-   "url": "https://bitcoinmagazine.com/markets/strive-asst-stock-crypto-stocks-crash",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-03T20:15:00+00:00",
-   "summary": "Bitcoin Magazine Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears Strive shares fell about 20% Thursday, leading a broad crypto stock selloff that hit Strategy, Coinbase, MARA and Circle as bitcoin crashed on quantum fears. This post Strive (ASST) Stock Sink…",
-   "score": 0.1197
-  },
-  {
-   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-   "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-   "source": "Decrypt",
-   "published": "2026-12-06T16:01:03+00:00",
-   "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
-   "score": 0.1171
-  },
-  {
-   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-   "source": "Decrypt",
-   "published": "2026-12-06T11:37:58+00:00",
-   "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
-   "score": 0.0879
-  },
-  {
-   "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-   "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-   "source": "CoinDesk",
-   "published": "2026-12-04T11:20:46+00:00",
-   "summary": "",
-   "score": 0.0876
-  },
-  {
-   "title": "Strategy Stock (MSTR) Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes",
-   "url": "https://bitcoinmagazine.com/news/strategy-stock-plunges-18-bitcoin-crash",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-03T12:55:28+00:00",
-   "summary": "Bitcoin Magazine Strategy Stock (MSTR) Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes Strategy shares fell about 18% in premarket trading Thursday to a new 52-week low as bitcoin's crash left the company's 852,500 BTC worth roughly $20 billion less than it paid. This…",
-   "score": 0.0862
-  },
-  {
-   "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-   "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-02T08:32:09+00:00",
-   "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
-   "score": 0.0788
+   "score": 0.0874
   }
  ]
 }
