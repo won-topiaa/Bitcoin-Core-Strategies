@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10T20:47:55+00:00",
+ "fetched": "2026-12-11T12:00:08+00:00",
  "sources_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -9,20 +9,20 @@
  "sources_failed": [],
  "items": [
   {
-   "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-10T16:45:07+00:00",
-   "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
-   "score": 3.1127
+   "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+   "url": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
+   "source": "CoinDesk",
+   "published": "2026-12-11T06:06:46+00:00",
+   "summary": "",
+   "score": 2.7554
   },
   {
-   "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
-   "url": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
-   "source": "CoinDesk",
-   "published": "2026-12-10T17:02:39+00:00",
-   "summary": "",
-   "score": 2.9364
+   "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+   "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-11T00:55:47+00:00",
+   "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
+   "score": 2.5567
   },
   {
    "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
@@ -30,7 +30,7 @@
    "source": "Decrypt",
    "published": "2026-12-10T18:36:04+00:00",
    "summary": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's nearly out of time to pass it.",
-   "score": 2.9063
+   "score": 2.3334
   },
   {
    "title": "Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades",
@@ -38,23 +38,31 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-10T18:13:18+00:00",
    "summary": "Bitcoin Magazine Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades In his weekly CIO memo on Wednesday, Hougan said last week’s AI cryptography scare leaves crypto in “the best of all possible worlds” if blockchains deliver u…",
-   "score": 2.6977
+   "score": 2.1659
   },
   {
-   "title": "Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer",
-   "url": "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-10T18:51:25+00:00",
-   "summary": "▶ Bitcoin Magazine Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer Doomberg says the Fed's latest rate hike is a policy error, and possibly \"theater to provoke the crisis that's needed to print. This post Doomberg: The Fed Hike Is “Theater” to Unleash the Money…",
-   "score": 1.9447
+   "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+   "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-10T16:45:07+00:00",
+   "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
+   "score": 1.9993
   },
   {
-   "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
-   "url": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
+   "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
+   "url": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
    "source": "CoinDesk",
-   "published": "2026-12-10T05:55:04+00:00",
+   "published": "2026-12-10T17:02:39+00:00",
    "summary": "",
-   "score": 1.9359
+   "score": 1.8861
+  },
+  {
+   "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
+   "url": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-10T21:03:11+00:00",
+   "summary": "Bitcoin Magazine Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do Doomberg said Thursday that bitcoin could harden against quantum threats before banks do, and called the Fed’s rate hike “theater to provoke the crisis that’s needed to print.” This post D…",
+   "score": 1.6117
   },
   {
    "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
@@ -62,39 +70,31 @@
    "source": "Decrypt",
    "published": "2026-12-10T17:46:30+00:00",
    "summary": "Bitcoin, stocks, and other risk assets fell Thursday as November's inflation figures reinforced expectations that the Federal Reserve will continue raising interest rates in 2027, despite some relief at the pump.",
-   "score": 1.9145
-  },
-  {
-   "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-   "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-10T11:34:16+00:00",
-   "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
-   "score": 1.7505
-  },
-  {
-   "title": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
-   "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
-   "source": "CoinDesk",
-   "published": "2026-12-10T09:52:39+00:00",
-   "summary": "",
-   "score": 1.5305
-  },
-  {
-   "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
-   "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-10T00:45:00+00:00",
-   "summary": "Bitcoin Magazine Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days Senator Cynthia Lummis introduced a bill that would require single-asset spot crypto ETPs to disclose their fork rules in advance and to keep forked assets for shareh…",
-   "score": 1.4374
+   "score": 1.5372
   },
   {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-10T13:30:36+00:00",
+   "published": "2026-12-11T06:00:00+00:00",
    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "score": 1.2673
+   "score": 1.2911
+  },
+  {
+   "title": "Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer",
+   "url": "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-10T18:51:25+00:00",
+   "summary": "▶ Bitcoin Magazine Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer Doomberg says the Fed's latest rate hike is a policy error, and possibly \"theater to provoke the crisis that's needed to print. This post Doomberg: The Fed Hike Is “Theater” to Unleash the Money…",
+   "score": 1.2491
+  },
+  {
+   "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+   "url": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
+   "source": "CoinDesk",
+   "published": "2026-12-10T05:55:04+00:00",
+   "summary": "",
+   "score": 1.2434
   },
   {
    "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
@@ -102,15 +102,31 @@
    "source": "Decrypt",
    "published": "2026-12-09T13:40:05+00:00",
    "summary": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn.",
-   "score": 1.2248
+   "score": 0.9834
   },
   {
-   "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
-   "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+   "title": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
+   "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
    "source": "CoinDesk",
-   "published": "2026-12-08T11:37:00+00:00",
+   "published": "2026-12-10T09:52:39+00:00",
    "summary": "",
-   "score": 1.0089
+   "score": 0.9831
+  },
+  {
+   "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
+   "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-10T00:45:00+00:00",
+   "summary": "Bitcoin Magazine Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days Senator Cynthia Lummis introduced a bill that would require single-asset spot crypto ETPs to disclose their fork rules in advance and to keep forked assets for shareh…",
+   "score": 0.9232
+  },
+  {
+   "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-10T11:34:16+00:00",
+   "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
+   "score": 0.8995
   },
   {
    "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
@@ -118,7 +134,15 @@
    "source": "Decrypt",
    "published": "2026-12-09T13:02:58+00:00",
    "summary": "The market likes it, with Bitcoin rallying on the back of the news alongside a two-day streak of ETF inflows.",
-   "score": 0.9711
+   "score": 0.7797
+  },
+  {
+   "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+   "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+   "source": "CoinDesk",
+   "published": "2026-12-08T11:37:00+00:00",
+   "summary": "",
+   "score": 0.648
   },
   {
    "title": "Bitcoin: The Whales Have Arrived",
@@ -126,7 +150,7 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-08T23:15:18+00:00",
    "summary": "▶ Bitcoin Magazine Bitcoin: The Whales Have Arrived Did whales really buy the Bitcoin crash? This post Bitcoin: The Whales Have Arrived first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "score": 0.9549
+   "score": 0.6133
   },
   {
    "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
@@ -134,15 +158,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-09T22:23:37+00:00",
    "summary": "The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.",
-   "score": 0.9262
-  },
-  {
-   "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
-   "url": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-08T15:22:27+00:00",
-   "summary": "Bitcoin Magazine Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run Empery Digital (EMPD) sold the last of its bitcoin during the week ended Dec. 4 to fund an AI data center investment, the company said in an SEC filing on Monday, e…",
-   "score": 0.7575
+   "score": 0.5949
   },
   {
    "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
@@ -150,7 +166,15 @@
    "source": "Decrypt",
    "published": "2026-12-10T13:34:20+00:00",
    "summary": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
-   "score": 0.738
+   "score": 0.5925
+  },
+  {
+   "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
+   "url": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-08T15:22:27+00:00",
+   "summary": "Bitcoin Magazine Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run Empery Digital (EMPD) sold the last of its bitcoin during the week ended Dec. 4 to fund an AI data center investment, the company said in an SEC filing on Monday, e…",
+   "score": 0.4865
   },
   {
    "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
@@ -158,23 +182,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-09T08:20:00+00:00",
    "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
-   "score": 0.7258
-  },
-  {
-   "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
-   "url": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000",
-   "source": "CoinDesk",
-   "published": "2026-12-10T06:03:54+00:00",
-   "summary": "",
-   "score": 0.6622
-  },
-  {
-   "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
-   "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-09T19:36:01+00:00",
-   "summary": "Bitcoin Magazine Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027 The Federal Reserve raised rates to 4.00% to 4.25% in a 12-0 vote, and the bitcoin price fell back under $50,000 minutes after the decision. This post Fed Raises Rates by…",
-   "score": 0.5693
+   "score": 0.4662
   },
   {
    "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
@@ -182,7 +190,23 @@
    "source": "Decrypt",
    "published": "2026-12-09T19:10:07+00:00",
    "summary": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central bank's target.",
-   "score": 0.5658
+   "score": 0.4543
+  },
+  {
+   "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
+   "url": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000",
+   "source": "CoinDesk",
+   "published": "2026-12-10T06:03:54+00:00",
+   "summary": "",
+   "score": 0.4253
+  },
+  {
+   "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
+   "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-09T19:36:01+00:00",
+   "summary": "Bitcoin Magazine Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027 The Federal Reserve raised rates to 4.00% to 4.25% in a 12-0 vote, and the bitcoin price fell back under $50,000 minutes after the decision. This post Fed Raises Rates by…",
+   "score": 0.3657
   },
   {
    "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
@@ -190,7 +214,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-09T11:05:16+00:00",
    "summary": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
-   "score": 0.5639
+   "score": 0.3622
   },
   {
    "title": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases",
@@ -198,23 +222,7 @@
    "source": "CoinDesk",
    "published": "2026-12-09T13:02:02+00:00",
    "summary": "",
-   "score": 0.5178
-  },
-  {
-   "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-   "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-09T16:27:50+00:00",
-   "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
-   "score": 0.4353
-  },
-  {
-   "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
-   "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-08T23:23:58+00:00",
-   "summary": "Bitcoin Magazine GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost GameStop (GME) sold about 3,858 BTC for $328.7 million and delivered another 864 BTC to settle covered calls last quarter, leaving it with no bitcoin, its 10-Q showed. This post GameSt…",
-   "score": 0.4219
+   "score": 0.3326
   },
   {
    "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
@@ -222,23 +230,23 @@
    "source": "Decrypt",
    "published": "2026-12-09T09:49:02+00:00",
    "summary": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025.",
-   "score": 0.3955
+   "score": 0.3175
   },
   {
-   "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-   "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+   "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-07T21:21:48+00:00",
-   "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
-   "score": 0.3364
+   "published": "2026-12-09T16:27:50+00:00",
+   "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
+   "score": 0.2796
   },
   {
-   "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
-   "url": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
-   "source": "CoinDesk",
-   "published": "2026-12-09T07:09:51+00:00",
-   "summary": "",
-   "score": 0.3045
+   "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
+   "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-08T23:23:58+00:00",
+   "summary": "Bitcoin Magazine GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost GameStop (GME) sold about 3,858 BTC for $328.7 million and delivered another 864 BTC to settle covered calls last quarter, leaving it with no bitcoin, its 10-Q showed. This post GameSt…",
+   "score": 0.271
   },
   {
    "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
@@ -246,31 +254,23 @@
    "source": "Decrypt",
    "published": "2026-12-07T16:46:02+00:00",
    "summary": "Bitcoin recovered from a near-three-year low as AI developers downplayed cryptographic risks, but record market fear and a looming Federal Reserve rate hike threaten to derail the cryptocurrency's tentative rebound.",
-   "score": 0.3008
+   "score": 0.2415
   },
   {
-   "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
-   "url": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-08T15:47:50+00:00",
-   "summary": "Bitcoin Magazine SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks The SEC has proposed rules that would allow brokerages to custody stocks, tokenized securities, and bitcoin under unified customer protections. This post SEC Proposes Rules Letting Broker…",
-   "score": 0.2439
-  },
-  {
-   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-   "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+   "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-07T08:40:22+00:00",
-   "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
-   "score": 0.239
+   "published": "2026-12-07T21:21:48+00:00",
+   "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
+   "score": 0.2161
   },
   {
-   "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-   "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+   "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+   "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
    "source": "CoinDesk",
-   "published": "2026-12-08T05:21:11+00:00",
+   "published": "2026-12-11T11:02:33+00:00",
    "summary": "",
-   "score": 0.2349
+   "score": 0.2068
   },
   {
    "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
@@ -278,23 +278,31 @@
    "source": "Decrypt",
    "published": "2026-12-07T13:51:41+00:00",
    "summary": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
-   "score": 0.2307
+   "score": 0.1853
   },
   {
-   "title": "Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff",
-   "url": "https://bitcoinmagazine.com/videos/peter-tchir-strategys-strc-showing-stress-after-quantum-selloff",
+   "title": "Live news: Oil slides 4% on Iran peace hopes as bitcoin hovers near $47,000",
+   "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+   "source": "CoinDesk",
+   "published": "2026-12-11T10:27:34+00:00",
+   "summary": "",
+   "score": 0.1641
+  },
+  {
+   "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
+   "url": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-07T21:30:23+00:00",
-   "summary": "▶ Bitcoin Magazine Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff After Bitcoin's biggest liquidation on record, Peter Tchir of Academy Securities says digital asset treasury companies are \"a bit of a problem\" because they're leveraged to the trade. This post…",
-   "score": 0.1858
+   "published": "2026-12-08T15:47:50+00:00",
+   "summary": "Bitcoin Magazine SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks The SEC has proposed rules that would allow brokerages to custody stocks, tokenized securities, and bitcoin under unified customer protections. This post SEC Proposes Rules Letting Broker…",
+   "score": 0.1566
   },
   {
-   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-08T13:30:00+00:00",
-   "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
-   "score": 0.1812
+   "published": "2026-12-07T08:40:22+00:00",
+   "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
+   "score": 0.1535
   },
   {
    "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
@@ -302,31 +310,23 @@
    "source": "Decrypt",
    "published": "2026-12-08T13:18:00+00:00",
    "summary": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
-   "score": 0.1807
+   "score": 0.1451
   },
   {
-   "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
-   "url": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
+   "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+   "url": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
    "source": "CoinDesk",
-   "published": "2026-12-07T12:27:04+00:00",
+   "published": "2026-12-09T07:09:51+00:00",
    "summary": "",
-   "score": 0.1472
+   "score": 0.1252
   },
   {
-   "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-   "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-08T08:31:57+00:00",
-   "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
-   "score": 0.1349
-  },
-  {
-   "title": "BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty",
-   "url": "https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty",
+   "title": "Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff",
+   "url": "https://bitcoinmagazine.com/videos/peter-tchir-strategys-strc-showing-stress-after-quantum-selloff",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-10T19:45:29+00:00",
-   "summary": "▶ Bitcoin Magazine BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty In August, BitGo CEO Mike Belshe put 100 Bitcoin in a public wallet and dared Anthropic to come and take it. This post BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty first app…",
-   "score": 0.1322
+   "published": "2026-12-07T21:30:23+00:00",
+   "summary": "▶ Bitcoin Magazine Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff After Bitcoin's biggest liquidation on record, Peter Tchir of Academy Securities says digital asset treasury companies are \"a bit of a problem\" because they're leveraged to the trade. This post…",
+   "score": 0.1193
   }
  ]
 }
