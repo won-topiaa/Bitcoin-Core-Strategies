@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T21:10:41+00:00",
+ "fetched": "2026-12-18T02:13:55+00:00",
  "sources_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -14,7 +14,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-17T17:35:38+00:00",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
-   "score": 3.6083
+   "score": 3.3544
   },
   {
    "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
@@ -22,7 +22,7 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-17T14:58:00+00:00",
    "summary": "Bitcoin Magazine SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws The SEC’s Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no…",
-   "score": 3.0169
+   "score": 2.8046
   },
   {
    "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
@@ -30,7 +30,7 @@
    "source": "Decrypt",
    "published": "2026-12-16T16:18:09+00:00",
    "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
-   "score": 2.9657
+   "score": 2.7569
   },
   {
    "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
@@ -38,15 +38,15 @@
    "source": "Cointelegraph",
    "published": "2026-12-16T16:24:15+00:00",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-   "score": 2.376
+   "score": 2.2088
   },
   {
-   "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
+   "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
+   "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-17T19:19:08+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% The bitcoin price held above $46,000 Thursday afternoon after reaching $46,444.44 at 1:15 p.m. ET, as Strategy and Strive rose about 10% and a chip-led rally lifted the S&P 500 2.8%.…",
-   "score": 1.8691
+   "published": "2026-12-17T20:35:38+00:00",
+   "summary": "▶ Bitcoin Magazine Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027 Theya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation. This post Joe Consorti: Fed Risks Massive Polic…",
+   "score": 1.8436
   },
   {
    "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
@@ -54,7 +54,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-17T13:13:17+00:00",
    "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
-   "score": 1.7116
+   "score": 1.5911
   },
   {
    "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
@@ -62,15 +62,15 @@
    "source": "Decrypt",
    "published": "2026-12-15T18:16:03+00:00",
    "summary": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
-   "score": 1.6492
+   "score": 1.5331
   },
   {
-   "title": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000",
-   "url": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000",
+   "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-17T15:45:00+00:00",
-   "summary": "Bitcoin Magazine US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000 Initial jobless claims fell by 14,000 to 181,000 last week, while November housing starts dropped 7.1% and the Philadelphia Fed’s factory index slid to 2.3, and the bitcoin price cli…",
-   "score": 1.4794
+   "published": "2026-12-17T19:19:08+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% The bitcoin price held above $46,000 Thursday afternoon after reaching $46,444.44 at 1:15 p.m. ET, as Strategy and Strive rose about 10% and a chip-led rally lifted the S&P 500 2.8%.…",
+   "score": 1.3901
   },
   {
    "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -78,23 +78,23 @@
    "source": "Decrypt",
    "published": "2026-12-17T20:05:41+00:00",
    "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
-   "score": 1.2601
+   "score": 1.1714
+  },
+  {
+   "title": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000",
+   "url": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-17T15:45:00+00:00",
+   "summary": "Bitcoin Magazine US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000 Initial jobless claims fell by 14,000 to 181,000 last week, while November housing starts dropped 7.1% and the Philadelphia Fed’s factory index slid to 2.3, and the bitcoin price cli…",
+   "score": 1.1002
   },
   {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-17T13:20:38+00:00",
+   "published": "2026-12-17T21:59:21+00:00",
    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "score": 1.0059
-  },
-  {
-   "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
-   "url": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-17T19:09:08+00:00",
-   "summary": "Bitcoin Magazine Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds A solo miner running a Bitaxe, an open-source home mining device, found Bitcoin block 980,373 through Public Pool at 12:56 a.m. ET on Wednesday and collected the full reward of 3.…",
-   "score": 0.9945
+   "score": 1.0595
   },
   {
    "title": "Bitcoin's scariest signal is here and it has a bullish history",
@@ -102,7 +102,7 @@
    "source": "CoinDesk",
    "published": "2026-12-17T12:22:17+00:00",
    "summary": "",
-   "score": 0.8806
+   "score": 0.8186
   },
   {
    "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
@@ -110,15 +110,15 @@
    "source": "Decrypt",
    "published": "2026-12-17T15:27:34+00:00",
    "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
-   "score": 0.8486
+   "score": 0.7888
   },
   {
-   "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
-   "url": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
+   "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
+   "url": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-16T14:58:00+00:00",
-   "summary": "Bitcoin Magazine Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base Coinbase added 11 tokens referencing BlackRock’s iShares ETFs to its tokenized stock lineup on Base, each backed by an ETF share in custody, and said its tokenized stocks have p…",
-   "score": 0.7943
+   "published": "2026-12-17T19:09:08+00:00",
+   "summary": "Bitcoin Magazine Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds A solo miner running a Bitaxe, an open-source home mining device, found Bitcoin block 980,373 through Public Pool at 12:56 a.m. ET on Wednesday and collected the full reward of 3.…",
+   "score": 0.7396
   },
   {
    "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
@@ -126,15 +126,15 @@
    "source": "CoinDesk",
    "published": "2026-12-16T03:20:01+00:00",
    "summary": "",
-   "score": 0.6995
+   "score": 0.6503
   },
   {
-   "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
+   "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
+   "url": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-16T14:07:18+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Falls Near $43,000 as ETF Outflows Continue The bitcoin price fell to $43,359.64 at 4:18 a.m. ET Wednesday, breaking below Tuesday’s overnight low of $43,628.88, as spot bitcoin ETFs lost $250.8 million on Tuesday, their fourth straight day of with…",
-   "score": 0.6278
+   "published": "2026-12-16T14:58:00+00:00",
+   "summary": "Bitcoin Magazine Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base Coinbase added 11 tokens referencing BlackRock’s iShares ETFs to its tokenized stock lineup on Base, each backed by an ETF share in custody, and said its tokenized stocks have p…",
+   "score": 0.5908
   },
   {
    "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
@@ -142,7 +142,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-17T08:17:35+00:00",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
-   "score": 0.6121
+   "score": 0.569
   },
   {
    "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
@@ -150,7 +150,15 @@
    "source": "CoinDesk",
    "published": "2026-12-17T11:06:15+00:00",
    "summary": "",
-   "score": 0.5534
+   "score": 0.5144
+  },
+  {
+   "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-16T14:07:18+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Falls Near $43,000 as ETF Outflows Continue The bitcoin price fell to $43,359.64 at 4:18 a.m. ET Wednesday, breaking below Tuesday’s overnight low of $43,628.88, as spot bitcoin ETFs lost $250.8 million on Tuesday, their fourth straight day of with…",
+   "score": 0.4669
   },
   {
    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
@@ -158,7 +166,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-16T21:44:46+00:00",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
-   "score": 0.4672
+   "score": 0.4343
   },
   {
    "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
@@ -166,7 +174,7 @@
    "source": "Decrypt",
    "published": "2026-12-15T10:40:27+00:00",
    "summary": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
-   "score": 0.4399
+   "score": 0.409
   },
   {
    "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
@@ -174,15 +182,7 @@
    "source": "CoinDesk",
    "published": "2026-12-17T09:38:54+00:00",
    "summary": "",
-   "score": 0.4335
-  },
-  {
-   "title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-17T14:00:50+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally The bitcoin price climbed to $45,800 at 6:10 a.m. ET Thursday, its highest level since Tuesday afternoon, after bouncing about 7.9% from Wednesday’s low of $42,450 as a chip-led…",
-   "score": 0.4255
+   "score": 0.403
   },
   {
    "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
@@ -190,7 +190,15 @@
    "source": "Cointelegraph",
    "published": "2026-12-14T07:36:02+00:00",
    "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
-   "score": 0.3428
+   "score": 0.3187
+  },
+  {
+   "title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-17T14:00:50+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally The bitcoin price climbed to $45,800 at 6:10 a.m. ET Thursday, its highest level since Tuesday afternoon, after bouncing about 7.9% from Wednesday’s low of $42,450 as a chip-led…",
+   "score": 0.3164
   },
   {
    "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
@@ -198,7 +206,7 @@
    "source": "CoinDesk",
    "published": "2026-12-14T06:29:54+00:00",
    "summary": "",
-   "score": 0.328
+   "score": 0.3049
   },
   {
    "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
@@ -206,15 +214,7 @@
    "source": "Decrypt",
    "published": "2026-12-14T11:28:37+00:00",
    "summary": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.",
-   "score": 0.3021
-  },
-  {
-   "title": "Why Bitcoin is The Cybersecurity Highground",
-   "url": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-16T17:30:18+00:00",
-   "summary": "▶ Bitcoin Magazine Why Bitcoin is The Cybersecurity Highground AI hacking is heating up, from nuclear labs and NASA to federal courts, the Patent Office and local governments in 24 states. This post Why Bitcoin is The Cybersecurity Highground first appeared on Bitcoin Magazine a…",
-   "score": 0.2813
+   "score": 0.2809
   },
   {
    "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
@@ -222,7 +222,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-15T18:03:32+00:00",
    "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
-   "score": 0.2506
+   "score": 0.233
   },
   {
    "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
@@ -230,7 +230,15 @@
    "source": "CoinDesk",
    "published": "2026-12-15T04:42:43+00:00",
    "summary": "",
-   "score": 0.2325
+   "score": 0.2161
+  },
+  {
+   "title": "Why Bitcoin is The Cybersecurity Highground",
+   "url": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-16T17:30:18+00:00",
+   "summary": "▶ Bitcoin Magazine Why Bitcoin is The Cybersecurity Highground AI hacking is heating up, from nuclear labs and NASA to federal courts, the Patent Office and local governments in 24 states. This post Why Bitcoin is The Cybersecurity Highground first appeared on Bitcoin Magazine a…",
+   "score": 0.2092
   },
   {
    "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
@@ -238,7 +246,7 @@
    "source": "Decrypt",
    "published": "2026-12-14T16:23:12+00:00",
    "summary": "The transfer comes amid a surge in activity from long-dormant Bitcoin wallets, as concerns over advances in artificial intelligence and quantum computing prompt a broader reassessment of the cryptocurrency’s security.",
-   "score": 0.2249
+   "score": 0.209
   },
   {
    "title": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
@@ -246,7 +254,7 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-15T12:49:34+00:00",
    "summary": "Bitcoin Magazine Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday The bitcoin price fell to $43,628.88 at 1:54 a.m. ET Tuesday, its lowest level since Dec. 5, before recovering above $45,000 by morning as spot bitcoin ETFs posted $289 millio…",
-   "score": 0.2231
+   "score": 0.1659
   },
   {
    "title": "For the first time in three years, bitcoin is falling harder than other coins",
@@ -254,15 +262,7 @@
    "source": "CoinDesk",
    "published": "2026-12-16T18:22:25+00:00",
    "summary": "",
-   "score": 0.178
-  },
-  {
-   "title": "StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027",
-   "url": "https://bitcoinmagazine.com/videos/stonexs-mark-palmer-mstr-435-buy-rating-intact-sees-significant-rebound-in-2027",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-15T21:00:14+00:00",
-   "summary": "▶ Bitcoin Magazine StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027 StoneX senior analyst Mark Palmer keeps his $435 Strategy (MSTR) price target intact despite AI hacking and quantum fears, calling for a \"significant rebound\" in 2027. This…",
-   "score": 0.174
+   "score": 0.1655
   },
   {
    "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
@@ -270,7 +270,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-16T10:05:34+00:00",
    "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-   "score": 0.1617
+   "score": 0.1504
   },
   {
    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
@@ -278,15 +278,15 @@
    "source": "Decrypt",
    "published": "2026-12-16T20:36:03+00:00",
    "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
-   "score": 0.1471
+   "score": 0.1367
   },
   {
-   "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
-   "url": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
+   "title": "StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027",
+   "url": "https://bitcoinmagazine.com/videos/stonexs-mark-palmer-mstr-435-buy-rating-intact-sees-significant-rebound-in-2027",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-15T20:00:53+00:00",
-   "summary": "▶ Bitcoin Magazine Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real security issues. This post Lyn Alden on Bitcoin & AI Hacking’s…",
-   "score": 0.1373
+   "published": "2026-12-15T21:00:14+00:00",
+   "summary": "▶ Bitcoin Magazine StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027 StoneX senior analyst Mark Palmer keeps his $435 Strategy (MSTR) price target intact despite AI hacking and quantum fears, calling for a \"significant rebound\" in 2027. This…",
+   "score": 0.1294
   },
   {
    "title": "Bitcoin's obituaries are back, and that's a good thing",
@@ -294,7 +294,7 @@
    "source": "CoinDesk",
    "published": "2026-12-16T14:00:00+00:00",
    "summary": "",
-   "score": 0.1337
+   "score": 0.1243
   },
   {
    "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
@@ -302,15 +302,15 @@
    "source": "Cointelegraph",
    "published": "2026-12-14T13:22:54+00:00",
    "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
-   "score": 0.1187
+   "score": 0.1104
   },
   {
-   "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
-   "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
+   "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
+   "url": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-16T21:00:20+00:00",
-   "summary": "▶ Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem Middelkoop Sees Bitcoin B…",
-   "score": 0.1091
+   "published": "2026-12-15T20:00:53+00:00",
+   "summary": "▶ Bitcoin Magazine Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real security issues. This post Lyn Alden on Bitcoin & AI Hacking’s…",
+   "score": 0.1021
   },
   {
    "title": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
@@ -318,15 +318,15 @@
    "source": "CoinDesk",
    "published": "2026-12-16T12:01:03+00:00",
    "summary": "",
-   "score": 0.1039
+   "score": 0.0966
   },
   {
-   "title": "New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029",
-   "url": "https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening",
+   "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
+   "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-15T20:58:32+00:00",
-   "summary": "Bitcoin Magazine New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029 New York Fed President John Williams said his outlook assumes “some further tightening” next year and that inflation will not return to 2% until 2029, a day after other Fed officials ca…",
-   "score": 0.0856
+   "published": "2026-12-16T21:00:20+00:00",
+   "summary": "▶ Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem Middelkoop Sees Bitcoin B…",
+   "score": 0.0811
   }
  ]
 }
