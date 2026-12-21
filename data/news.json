@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T12:54:14+00:00",
+ "fetched": "2026-12-21T23:32:25+00:00",
  "sources_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -14,23 +14,55 @@
    "source": "Cointelegraph",
    "published": "2026-12-21T10:08:20+00:00",
    "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
-   "score": 2.8826
+   "score": 2.4721
+  },
+  {
+   "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+   "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+   "source": "Decrypt",
+   "published": "2026-12-21T13:27:48+00:00",
+   "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
+   "score": 2.4208
+  },
+  {
+   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+   "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-21T17:42:56+00:00",
+   "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
+   "score": 1.8386
+  },
+  {
+   "title": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-21T14:33:30+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Falls Below $45,000 as Weekend Rally Fades The bitcoin price fell to $44,823.88 at 9:12 a.m. ET on Monday, down 5.5% from a weekend high of $47,437.54 reached at 3:17 a.m. ET Saturday, as a rally that began Friday gave way to selling through Sunday…",
+   "score": 1.581
   },
   {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-21T06:00:00+00:00",
+   "published": "2026-12-21T22:20:25+00:00",
    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "score": 1.593
+   "score": 1.3838
   },
   {
-   "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
-   "url": "https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught",
+   "title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase",
+   "url": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-20T16:00:13+00:00",
-   "summary": "▶ Bitcoin Magazine Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught Hydra Host co-founder and CEO Ariel Deschapell warns that every bank you've ever heard of will eventually be hacked as AI finds new holes. This post Ariel Deschapell: Bitcoin Stands Apar…",
-   "score": 1.4789
+   "published": "2026-12-21T14:29:54+00:00",
+   "summary": "Bitcoin Magazine Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a Form 8-K filed Monday, tripling the 500 BTC i…",
+   "score": 1.1233
+  },
+  {
+   "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+   "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+   "source": "CoinDesk",
+   "published": "2026-12-21T13:59:30+00:00",
+   "summary": "",
+   "score": 0.8712
   },
   {
    "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
@@ -38,7 +70,31 @@
    "source": "Cointelegraph",
    "published": "2026-12-21T03:52:03+00:00",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
-   "score": 1.2357
+   "score": 0.8478
+  },
+  {
+   "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
+   "url": "https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-20T16:00:13+00:00",
+   "summary": "▶ Bitcoin Magazine Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught Hydra Host co-founder and CEO Ariel Deschapell warns that every bank you've ever heard of will eventually be hacked as AI finds new holes. This post Ariel Deschapell: Bitcoin Stands Apar…",
+   "score": 0.8118
+  },
+  {
+   "title": "Top 10 Best-Performing Crypto Assets of 2026",
+   "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+   "source": "Decrypt",
+   "published": "2026-12-21T19:01:03+00:00",
+   "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
+   "score": 0.7494
+  },
+  {
+   "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+   "source": "CoinDesk",
+   "published": "2026-12-21T10:02:30+00:00",
+   "summary": "",
+   "score": 0.6583
   },
   {
    "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
@@ -46,23 +102,23 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-19T16:00:11+00:00",
    "summary": "▶ Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates. This post Playing the Fed Pivot: Bitcoin Will…",
-   "score": 1.0458
+   "score": 0.574
   },
   {
-   "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-   "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+   "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-21T13:28:07+00:00",
+   "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
+   "score": 0.5666
+  },
+  {
+   "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+   "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
    "source": "Decrypt",
-   "published": "2026-12-21T10:37:09+00:00",
-   "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
-   "score": 0.9675
-  },
-  {
-   "title": "Bitcoin is heading for its first-ever back-to-back annual loss",
-   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
-   "source": "CoinDesk",
-   "published": "2026-12-21T10:02:30+00:00",
-   "summary": "",
-   "score": 0.9595
+   "published": "2026-12-21T13:35:36+00:00",
+   "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+   "score": 0.5544
   },
   {
    "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
@@ -70,15 +126,23 @@
    "source": "CoinDesk",
    "published": "2026-12-21T09:18:10+00:00",
    "summary": "",
-   "score": 0.7595
+   "score": 0.5211
   },
   {
-   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+   "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+   "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
    "source": "Decrypt",
-   "published": "2026-12-16T16:18:09+00:00",
-   "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
-   "score": 0.6684
+   "published": "2026-12-21T10:37:09+00:00",
+   "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+   "score": 0.4248
+  },
+  {
+   "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+   "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-21T22:00:12+00:00",
+   "summary": "▶ Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds…",
+   "score": 0.4006
   },
   {
    "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
@@ -86,23 +150,15 @@
    "source": "CoinDesk",
    "published": "2026-12-19T12:39:00+00:00",
    "summary": "",
-   "score": 0.5739
+   "score": 0.3937
   },
   {
-   "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
-   "url": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+   "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
+   "url": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-17T14:58:00+00:00",
-   "summary": "Bitcoin Magazine SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws The SEC’s Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no…",
-   "score": 0.544
-  },
-  {
-   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-17T17:35:38+00:00",
-   "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
-   "score": 0.5205
+   "published": "2026-12-21T21:00:24+00:00",
+   "summary": "▶ Bitcoin Magazine Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff Coinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying the industry is not broken and people are panicking more than they should. This post Coinbase CTO Responds…",
+   "score": 0.3159
   },
   {
    "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
@@ -110,31 +166,31 @@
    "source": "CoinDesk",
    "published": "2026-12-21T05:16:41+00:00",
    "summary": "",
-   "score": 0.4586
+   "score": 0.3146
   },
   {
-   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
    "source": "Decrypt",
-   "published": "2026-12-18T17:08:44+00:00",
-   "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
-   "score": 0.433
+   "published": "2026-12-16T16:18:09+00:00",
+   "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+   "score": 0.2935
   },
   {
-   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-   "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-18T07:24:15+00:00",
-   "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
-   "score": 0.4013
+   "published": "2026-12-17T17:35:38+00:00",
+   "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+   "score": 0.2857
   },
   {
-   "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
-   "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+   "title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
+   "url": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-17T20:35:38+00:00",
-   "summary": "▶ Bitcoin Magazine Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027 Theya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation. This post Joe Consorti: Fed Risks Massive Polic…",
-   "score": 0.3576
+   "published": "2026-12-21T20:18:06+00:00",
+   "summary": "▶ Bitcoin Magazine David Zell: Anthropic’s Dangerous Power Games Risk the World David Zell, president of the Finney Foundation, warns Anthropic's new policy shows how much power a few AI companies hold over the tools people rely on. This post David Zell: Anthropic’s Dangerous Po…",
+   "score": 0.2502
   },
   {
    "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
@@ -142,15 +198,31 @@
    "source": "CoinDesk",
    "published": "2026-12-21T00:22:02+00:00",
    "summary": "",
-   "score": 0.3418
+   "score": 0.2345
   },
   {
-   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+   "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-18T07:24:15+00:00",
+   "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+   "score": 0.2203
+  },
+  {
+   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
    "source": "Decrypt",
-   "published": "2026-12-18T19:36:02+00:00",
-   "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
-   "score": 0.319
+   "published": "2026-12-18T17:08:44+00:00",
+   "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
+   "score": 0.1901
+  },
+  {
+   "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
+   "url": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-17T14:58:00+00:00",
+   "summary": "Bitcoin Magazine SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws The SEC’s Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no…",
+   "score": 0.1529
   },
   {
    "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
@@ -158,31 +230,15 @@
    "source": "Cointelegraph",
    "published": "2026-12-16T16:24:15+00:00",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-   "score": 0.2742
+   "score": 0.1505
   },
   {
-   "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-17T19:19:08+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% The bitcoin price held above $46,000 Thursday afternoon after reaching $46,444.44 at 1:15 p.m. ET, as Strategy and Strive rose about 10% and a chip-led rally lifted the S&P 500 2.8%.…",
-   "score": 0.2696
-  },
-  {
-   "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-   "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
    "source": "Decrypt",
-   "published": "2026-12-15T18:16:03+00:00",
-   "summary": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
-   "score": 0.2379
-  },
-  {
-   "title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
-   "url": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-18T14:49:21+00:00",
-   "summary": "Bitcoin Magazine VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation VanEck’s ChainCheck read 1.01 million BTC of aged coins moving in 30 days as a shift to newer address types, and Matthew Sigel said a chart of whale accumulation was “Not accumulation.” This…",
-   "score": 0.2144
+   "published": "2026-12-18T19:36:02+00:00",
+   "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+   "score": 0.1401
   },
   {
    "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
@@ -190,23 +246,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-18T21:09:22+00:00",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
-   "score": 0.2088
-  },
-  {
-   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-   "source": "Decrypt",
-   "published": "2026-12-17T20:05:41+00:00",
-   "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
-   "score": 0.1818
-  },
-  {
-   "title": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000",
-   "url": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-17T15:45:00+00:00",
-   "summary": "Bitcoin Magazine US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000 Initial jobless claims fell by 14,000 to 181,000 last week, while November housing starts dropped 7.1% and the Philadelphia Fed’s factory index slid to 2.3, and the bitcoin price cli…",
-   "score": 0.1707
+   "score": 0.1146
   },
   {
    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
@@ -214,7 +254,23 @@
    "source": "CoinDesk",
    "published": "2026-12-19T13:00:00+00:00",
    "summary": "",
-   "score": 0.1641
+   "score": 0.1126
+  },
+  {
+   "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+   "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+   "source": "Decrypt",
+   "published": "2026-12-15T18:16:03+00:00",
+   "summary": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
+   "score": 0.1045
+  },
+  {
+   "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
+   "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-17T20:35:38+00:00",
+   "summary": "▶ Bitcoin Magazine Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027 Theya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation. This post Joe Consorti: Fed Risks Massive Polic…",
+   "score": 0.1005
   },
   {
    "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -222,7 +278,23 @@
    "source": "Cointelegraph",
    "published": "2026-12-20T19:00:00+00:00",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
-   "score": 0.1619
+   "score": 0.0889
+  },
+  {
+   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "source": "Decrypt",
+   "published": "2026-12-17T20:05:41+00:00",
+   "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+   "score": 0.0798
+  },
+  {
+   "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-17T19:19:08+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% The bitcoin price held above $46,000 Thursday afternoon after reaching $46,444.44 at 1:15 p.m. ET, as Strategy and Strive rose about 10% and a chip-led rally lifted the S&P 500 2.8%.…",
+   "score": 0.0758
   },
   {
    "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
@@ -230,31 +302,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-17T13:13:17+00:00",
    "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
-   "score": 0.1264
-  },
-  {
-   "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-   "source": "Decrypt",
-   "published": "2026-12-17T15:27:34+00:00",
-   "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
-   "score": 0.1224
-  },
-  {
-   "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
-   "url": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-17T19:09:08+00:00",
-   "summary": "Bitcoin Magazine Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds A solo miner running a Bitaxe, an open-source home mining device, found Bitcoin block 980,373 through Public Pool at 12:56 a.m. ET on Wednesday and collected the full reward of 3.…",
-   "score": 0.1148
-  },
-  {
-   "title": "How the fight against financial crime is helping criminals",
-   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-20T14:00:00+00:00",
-   "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
-   "score": 0.0964
+   "score": 0.0694
   },
   {
    "title": "Bitcoin’s year in summary: More pain, less gain",
@@ -262,71 +310,23 @@
    "source": "CoinDesk",
    "published": "2026-12-18T12:22:40+00:00",
    "summary": "",
-   "score": 0.092
+   "score": 0.0631
   },
   {
-   "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
-   "url": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
+   "title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
+   "url": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-16T14:58:00+00:00",
-   "summary": "Bitcoin Magazine Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base Coinbase added 11 tokens referencing BlackRock’s iShares ETFs to its tokenized stock lineup on Base, each backed by an ETF share in custody, and said its tokenized stocks have p…",
-   "score": 0.0917
+   "published": "2026-12-18T14:49:21+00:00",
+   "summary": "Bitcoin Magazine VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation VanEck’s ChainCheck read 1.01 million BTC of aged coins moving in 30 days as a shift to newer address types, and Matthew Sigel said a chart of whale accumulation was “Not accumulation.” This…",
+   "score": 0.0602
   },
   {
-   "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
-   "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-19T18:30:04+00:00",
-   "summary": "▶ Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America’s Energy Bottleneck is Forcing a Race for the Arctic fir…",
-   "score": 0.0728
-  },
-  {
-   "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-   "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-   "source": "CoinDesk",
-   "published": "2026-12-18T10:37:46+00:00",
-   "summary": "",
-   "score": 0.0717
-  },
-  {
-   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+   "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
    "source": "Decrypt",
-   "published": "2026-12-15T10:40:27+00:00",
-   "summary": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
-   "score": 0.0635
-  },
-  {
-   "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-16T14:07:18+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Falls Near $43,000 as ETF Outflows Continue The bitcoin price fell to $43,359.64 at 4:18 a.m. ET Wednesday, breaking below Tuesday’s overnight low of $43,628.88, as spot bitcoin ETFs lost $250.8 million on Tuesday, their fourth straight day of with…",
-   "score": 0.058
-  },
-  {
-   "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
-   "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-   "source": "CoinDesk",
-   "published": "2026-12-18T07:52:10+00:00",
-   "summary": "",
-   "score": 0.0552
-  },
-  {
-   "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-   "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-17T08:17:35+00:00",
-   "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
-   "score": 0.0452
-  },
-  {
-   "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-   "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-   "source": "CoinDesk",
-   "published": "2026-12-18T05:30:56+00:00",
-   "summary": "",
-   "score": 0.0427
+   "published": "2026-12-17T15:27:34+00:00",
+   "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+   "score": 0.0537
   }
  ]
 }
