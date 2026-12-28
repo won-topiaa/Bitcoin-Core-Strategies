@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T02:49:58+00:00",
+ "fetched": "2026-12-28T14:08:57+00:00",
  "sources_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -14,7 +14,39 @@
    "source": "Cointelegraph",
    "published": "2026-12-28T01:41:23+00:00",
    "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
-   "score": 2.7542
+   "score": 2.3389
+  },
+  {
+   "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+   "source": "CoinDesk",
+   "published": "2026-12-28T05:08:50+00:00",
+   "summary": "",
+   "score": 1.7562
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-28T13:30:05+00:00",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "score": 1.7436
+  },
+  {
+   "title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
+   "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-28T14:04:14+00:00",
+   "summary": "Bitcoin Magazine Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock Strategy (MSTR), the largest corporate holder of bitcoin, bought no bitcoin between Dec. 21 and Dec. 27 and spent $242.6 million buying back shares of its STRC prefe…",
+   "score": 1.5982
+  },
+  {
+   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-28T03:28:24+00:00",
+   "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+   "score": 0.9874
   },
   {
    "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
@@ -22,7 +54,7 @@
    "source": "CoinDesk",
    "published": "2026-12-26T17:30:00+00:00",
    "summary": "",
-   "score": 1.1123
+   "score": 0.7557
   },
   {
    "title": "Bitcoin: The Fed Stole Christmas",
@@ -30,7 +62,15 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-25T14:00:05+00:00",
    "summary": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "score": 1.0386
+   "score": 0.7056
+  },
+  {
+   "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+   "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+   "source": "CoinDesk",
+   "published": "2026-12-28T08:35:30+00:00",
+   "summary": "",
+   "score": 0.5906
   },
   {
    "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
@@ -38,15 +78,23 @@
    "source": "Cointelegraph",
    "published": "2026-12-24T16:26:00+00:00",
    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-   "score": 0.9249
+   "score": 0.5027
   },
   {
-   "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-   "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+   "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+   "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
    "source": "CoinDesk",
-   "published": "2026-12-26T02:00:00+00:00",
+   "published": "2026-12-28T07:54:30+00:00",
    "summary": "",
-   "score": 0.7904
+   "score": 0.4679
+  },
+  {
+   "title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
+   "url": "https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-27T15:00:07+00:00",
+   "summary": "▶ Bitcoin Magazine Mark Valek: The Sovereign Debt Crisis Is Just Beginning Mark Valek, partner at Incrementum and co-author of the In Gold We Trust report, explains why the sovereign debt crisis is still in its early stages. This post Mark Valek: The Sovereign Debt Crisis Is Jus…",
+   "score": 0.4582
   },
   {
    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
@@ -54,7 +102,15 @@
    "source": "Cointelegraph",
    "published": "2026-12-25T08:44:07+00:00",
    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-   "score": 0.7392
+   "score": 0.4018
+  },
+  {
+   "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+   "source": "CoinDesk",
+   "published": "2026-12-28T04:04:25+00:00",
+   "summary": "",
+   "score": 0.3541
   },
   {
    "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
@@ -62,47 +118,15 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-24T17:30:07+00:00",
    "summary": "▶ Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile year. This post Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlo…",
-   "score": 0.618
+   "score": 0.3359
   },
   {
-   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+   "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-23T17:40:18+00:00",
-   "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-   "score": 0.5046
-  },
-  {
-   "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-   "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-   "source": "CoinDesk",
-   "published": "2026-12-24T07:41:12+00:00",
-   "summary": "",
-   "score": 0.4805
-  },
-  {
-   "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
-   "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-23T23:15:20+00:00",
-   "summary": "▶ Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoi…",
-   "score": 0.471
-  },
-  {
-   "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-   "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-   "source": "CoinDesk",
-   "published": "2026-12-25T06:45:19+00:00",
-   "summary": "",
-   "score": 0.3831
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-25T13:33:38+00:00",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "score": 0.372
+   "published": "2026-12-28T10:36:35+00:00",
+   "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
+   "score": 0.3114
   },
   {
    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
@@ -110,23 +134,31 @@
    "source": "Decrypt",
    "published": "2026-12-23T10:43:50+00:00",
    "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-   "score": 0.3566
+   "score": 0.3029
   },
   {
-   "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+   "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+   "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+   "source": "CoinDesk",
+   "published": "2026-12-26T02:00:00+00:00",
+   "summary": "",
+   "score": 0.275
+  },
+  {
+   "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+   "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-23T21:25:11+00:00",
-   "summary": "▶ Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by Patrick…",
-   "score": 0.2959
+   "published": "2026-12-23T23:15:20+00:00",
+   "summary": "▶ Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoi…",
+   "score": 0.256
   },
   {
-   "title": "The West is building walls. Build your plan B first",
-   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-27T14:00:00+00:00",
-   "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
-   "score": 0.2723
+   "published": "2026-12-23T17:40:18+00:00",
+   "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+   "score": 0.2194
   },
   {
    "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -134,23 +166,15 @@
    "source": "Decrypt",
    "published": "2026-12-22T19:01:02+00:00",
    "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
-   "score": 0.2527
+   "score": 0.2146
   },
   {
-   "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-   "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+   "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+   "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
    "source": "CoinDesk",
-   "published": "2026-12-26T12:30:00+00:00",
+   "published": "2026-12-24T07:41:12+00:00",
    "summary": "",
-   "score": 0.2355
-  },
-  {
-   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-27T12:00:00+00:00",
-   "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
-   "score": 0.2116
+   "score": 0.1672
   },
   {
    "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
@@ -158,7 +182,39 @@
    "source": "Decrypt",
    "published": "2026-12-24T16:01:02+00:00",
    "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
-   "score": 0.1936
+   "score": 0.1644
+  },
+  {
+   "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+   "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-23T21:25:11+00:00",
+   "summary": "▶ Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by Patrick…",
+   "score": 0.1608
+  },
+  {
+   "title": "The West is building walls. Build your plan B first",
+   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-27T14:00:00+00:00",
+   "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+   "score": 0.148
+  },
+  {
+   "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+   "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+   "source": "CoinDesk",
+   "published": "2026-12-25T06:45:19+00:00",
+   "summary": "",
+   "score": 0.1333
+  },
+  {
+   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-27T12:00:00+00:00",
+   "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+   "score": 0.115
   },
   {
    "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
@@ -166,55 +222,7 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-22T22:30:34+00:00",
    "summary": "▶ Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bi…",
-   "score": 0.1905
-  },
-  {
-   "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-   "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-   "source": "CoinDesk",
-   "published": "2026-12-23T12:56:21+00:00",
-   "summary": "",
-   "score": 0.1676
-  },
-  {
-   "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-   "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-   "source": "Decrypt",
-   "published": "2026-12-21T13:27:48+00:00",
-   "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
-   "score": 0.1477
-  },
-  {
-   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-25T09:42:25+00:00",
-   "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-   "score": 0.1474
-  },
-  {
-   "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
-   "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-23T16:00:00+00:00",
-   "summary": "Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China’s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as mining, with comments due…",
-   "score": 0.1401
-  },
-  {
-   "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-   "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-   "source": "CoinDesk",
-   "published": "2026-12-25T17:00:00+00:00",
-   "summary": "",
-   "score": 0.1137
-  },
-  {
-   "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
-   "url": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-22T21:45:28+00:00",
-   "summary": "▶ Bitcoin Magazine Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand DVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spending could force the Fed's hand in 2027. This post Dhaval Joshi: AI’s Hidden Depreciation Risk Could Fo…",
-   "score": 0.1077
+   "score": 0.1035
   },
   {
    "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
@@ -222,55 +230,47 @@
    "source": "Decrypt",
    "published": "2026-12-23T20:01:02+00:00",
    "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-   "score": 0.0928
+   "score": 0.0985
   },
   {
-   "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-   "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+   "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+   "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
    "source": "CoinDesk",
-   "published": "2026-12-25T12:30:00+00:00",
+   "published": "2026-12-26T12:30:00+00:00",
    "summary": "",
-   "score": 0.0853
+   "score": 0.0819
   },
   {
-   "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-23T16:46:36+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report The bitcoin price fell to a low of $46,073 on Wednesday after November PCE inflation topped forecasts, paring a Tuesday rally that carried it to $49,500. This post Bitcoi…",
-   "score": 0.0816
-  },
-  {
-   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-22T17:15:35+00:00",
-   "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
-   "score": 0.0775
+   "published": "2026-12-25T09:42:25+00:00",
+   "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+   "score": 0.0801
   },
   {
-   "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-   "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+   "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
+   "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-23T16:00:00+00:00",
+   "summary": "Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China’s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as mining, with comments due…",
+   "score": 0.0762
+  },
+  {
+   "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
+   "url": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
+   "source": "Bitcoin Magazine",
+   "published": "2026-12-22T21:45:28+00:00",
+   "summary": "▶ Bitcoin Magazine Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand DVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spending could force the Fed's hand in 2027. This post Dhaval Joshi: AI’s Hidden Depreciation Risk Could Fo…",
+   "score": 0.0585
+  },
+  {
+   "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
+   "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
    "source": "CoinDesk",
-   "published": "2026-12-25T06:12:21+00:00",
+   "published": "2026-12-23T12:56:21+00:00",
    "summary": "",
-   "score": 0.0623
-  },
-  {
-   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-25T18:00:00+00:00",
-   "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-   "score": 0.0591
-  },
-  {
-   "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
-   "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
-   "source": "Bitcoin Magazine",
-   "published": "2026-12-24T19:30:24+00:00",
-   "summary": "▶ Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table. This post How to Talk Bitcoin to Your Relatives Over the Holidays first appeared on Bit…",
-   "score": 0.0534
+   "score": 0.0583
   },
   {
    "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
@@ -278,39 +278,39 @@
    "source": "Decrypt",
    "published": "2026-12-22T15:18:13+00:00",
    "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
-   "score": 0.049
+   "score": 0.0521
   },
   {
-   "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-   "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-22T09:27:56+00:00",
-   "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
-   "score": 0.0443
-  },
-  {
-   "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+   "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
    "source": "Bitcoin Magazine",
-   "published": "2026-12-22T22:11:15+00:00",
-   "summary": "Bitcoin Magazine Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses The bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over $48,000 at 5:00 p.m. ET, as traders tied the rally to Anthropic’s Claude-written cryptography note…",
-   "score": 0.0399
+   "published": "2026-12-23T16:46:36+00:00",
+   "summary": "Bitcoin Magazine Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report The bitcoin price fell to a low of $46,073 on Wednesday after November PCE inflation topped forecasts, paring a Tuesday rally that carried it to $49,500. This post Bitcoi…",
+   "score": 0.0444
   },
   {
-   "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-   "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-   "source": "CoinDesk",
-   "published": "2026-12-24T13:17:43+00:00",
-   "summary": "",
-   "score": 0.039
-  },
-  {
-   "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-   "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-23T09:00:17+00:00",
-   "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
-   "score": 0.0332
+   "published": "2026-12-22T17:15:35+00:00",
+   "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+   "score": 0.0421
+  },
+  {
+   "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+   "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+   "source": "CoinDesk",
+   "published": "2026-12-25T17:00:00+00:00",
+   "summary": "",
+   "score": 0.0396
+  },
+  {
+   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-25T18:00:00+00:00",
+   "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+   "score": 0.0321
   },
   {
    "title": "Top 10 Best-Performing Crypto Assets of 2026",
@@ -318,15 +318,15 @@
    "source": "Decrypt",
    "published": "2026-12-21T19:01:03+00:00",
    "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
-   "score": 0.0293
+   "score": 0.0311
   },
   {
-   "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-   "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+   "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+   "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
    "source": "CoinDesk",
-   "published": "2026-12-24T05:59:43+00:00",
+   "published": "2026-12-25T12:30:00+00:00",
    "summary": "",
-   "score": 0.0281
+   "score": 0.0297
   }
  ]
 }
