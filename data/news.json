@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T03:40:43+00:00",
+ "fetched": "2026-12-31T13:00:36+00:00",
  "sources_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -14,7 +14,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-31T02:14:05+00:00",
    "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
-   "score": 3.2319
+   "score": 2.8245
   },
   {
    "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
@@ -22,7 +22,15 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-30T22:36:25+00:00",
    "summary": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower. This post Bitcoin Price Ro…",
-   "score": 3.0669
+   "score": 2.6803
+  },
+  {
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-31T08:38:29+00:00",
+   "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+   "score": 2.2533
   },
   {
    "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
@@ -30,15 +38,7 @@
    "source": "Decrypt",
    "published": "2026-12-30T11:01:03+00:00",
    "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
-   "score": 2.3585
-  },
-  {
-   "title": "Fed officials float larger rate hikes as inflation progress stalls",
-   "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-30T21:46:13+00:00",
-   "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
-   "score": 1.8364
+   "score": 2.0612
   },
   {
    "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
@@ -46,15 +46,23 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-30T13:57:01+00:00",
    "summary": "Bitcoin Magazine Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom The bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by c…",
-   "score": 1.6403
+   "score": 1.4335
   },
   {
-   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-   "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Fed officials float larger rate hikes as inflation progress stalls",
+   "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-30T15:59:01+00:00",
-   "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
-   "score": 1.3514
+   "published": "2026-12-30T21:46:13+00:00",
+   "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+   "score": 1.2839
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-31T06:00:00+00:00",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "score": 1.018
   },
   {
    "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
@@ -62,15 +70,15 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-30T16:16:26+00:00",
    "summary": "Bitcoin Magazine Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing Coinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the metho…",
-   "score": 1.0856
+   "score": 0.9488
   },
   {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-30T22:19:54+00:00",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "score": 1.0427
+   "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+   "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+   "source": "CoinDesk",
+   "published": "2026-12-31T04:39:51+00:00",
+   "summary": "",
+   "score": 0.8865
   },
   {
    "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
@@ -78,15 +86,15 @@
    "source": "Decrypt",
    "published": "2026-12-29T19:16:03+00:00",
    "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
-   "score": 1.002
+   "score": 0.8757
   },
   {
-   "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-   "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-   "source": "CoinDesk",
-   "published": "2026-12-30T21:43:03+00:00",
-   "summary": "",
-   "score": 0.9175
+   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+   "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-30T15:59:01+00:00",
+   "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
+   "score": 0.7558
   },
   {
    "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
@@ -94,7 +102,15 @@
    "source": "Decrypt",
    "published": "2026-12-28T16:22:15+00:00",
    "summary": "The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in cash reserves.",
-   "score": 0.761
+   "score": 0.6651
+  },
+  {
+   "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+   "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+   "source": "CoinDesk",
+   "published": "2026-12-30T21:43:03+00:00",
+   "summary": "",
+   "score": 0.6415
   },
   {
    "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
@@ -102,7 +118,7 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-29T19:50:17+00:00",
    "summary": "Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Finance presented its report on virtual digital assets to Parliament on Tuesday and asked the tax board t…",
-   "score": 0.7112
+   "score": 0.6216
   },
   {
    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
@@ -110,23 +126,7 @@
    "source": "Cointelegraph",
    "published": "2026-12-29T08:29:09+00:00",
    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
-   "score": 0.6586
-  },
-  {
-   "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
-   "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-   "source": "CoinDesk",
-   "published": "2026-12-30T05:47:16+00:00",
-   "summary": "",
-   "score": 0.5832
-  },
-  {
-   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-   "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-30T11:44:23+00:00",
-   "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
-   "score": 0.5206
+   "score": 0.4604
   },
   {
    "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
@@ -134,23 +134,23 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-29T13:45:00+00:00",
    "summary": "Bitcoin Magazine Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years Putin signed a law on Dec. 28 setting criminal penalties for unregistered crypto miners and mining infrastructure operators, with an effective date of Jan. 7, 2…",
-   "score": 0.4737
+   "score": 0.414
   },
   {
-   "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+   "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+   "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
    "source": "CoinDesk",
-   "published": "2026-12-28T05:08:50+00:00",
+   "published": "2026-12-30T05:47:16+00:00",
    "summary": "",
-   "score": 0.4622
+   "score": 0.4077
   },
   {
-   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-29T16:52:31+00:00",
-   "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
-   "score": 0.3965
+   "published": "2026-12-30T11:44:23+00:00",
+   "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+   "score": 0.364
   },
   {
    "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
@@ -158,7 +158,23 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-29T13:15:00+00:00",
    "summary": "Bitcoin Magazine Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve Kazakhstan's Deputy Prime Minister Zhaslan Madiyev announced the project on Tuesday, five months after the government approved rules trading capped electricity p…",
-   "score": 0.3762
+   "score": 0.3288
+  },
+  {
+   "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+   "source": "CoinDesk",
+   "published": "2026-12-28T05:08:50+00:00",
+   "summary": "",
+   "score": 0.3232
+  },
+  {
+   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+   "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-29T16:52:31+00:00",
+   "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
+   "score": 0.2772
   },
   {
    "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
@@ -166,15 +182,7 @@
    "source": "CoinDesk",
    "published": "2026-12-30T04:50:01+00:00",
    "summary": "",
-   "score": 0.3681
-  },
-  {
-   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-   "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-28T19:17:10+00:00",
-   "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
-   "score": 0.2787
+   "score": 0.2574
   },
   {
    "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
@@ -182,15 +190,15 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-30T22:34:33+00:00",
    "summary": "Bitcoin Magazine Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-qu…",
-   "score": 0.2435
+   "score": 0.2128
   },
   {
-   "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-   "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
-   "source": "CoinDesk",
-   "published": "2026-12-29T12:58:52+00:00",
-   "summary": "",
-   "score": 0.2342
+   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+   "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-28T19:17:10+00:00",
+   "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
+   "score": 0.1948
   },
   {
    "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
@@ -198,15 +206,7 @@
    "source": "Decrypt",
    "published": "2026-12-28T17:50:47+00:00",
    "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
-   "score": 0.2221
-  },
-  {
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "published": "2026-12-29T17:41:49+00:00",
-   "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
-   "score": 0.2054
+   "score": 0.1941
   },
   {
    "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
@@ -214,15 +214,15 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-30T22:32:39+00:00",
    "summary": "Bitcoin Magazine NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s The NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin…",
-   "score": 0.1947
+   "score": 0.1702
   },
   {
-   "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-   "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+   "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+   "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
    "source": "CoinDesk",
-   "published": "2026-12-29T11:15:28+00:00",
+   "published": "2026-12-29T12:58:52+00:00",
    "summary": "",
-   "score": 0.1828
+   "score": 0.1638
   },
   {
    "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
@@ -230,15 +230,23 @@
    "source": "Decrypt",
    "published": "2026-12-28T16:58:01+00:00",
    "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control.",
-   "score": 0.1754
+   "score": 0.1533
   },
   {
-   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-   "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-29T12:11:54+00:00",
-   "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
-   "score": 0.1518
+   "published": "2026-12-29T17:41:49+00:00",
+   "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+   "score": 0.1436
+  },
+  {
+   "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+   "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+   "source": "CoinDesk",
+   "published": "2026-12-29T11:15:28+00:00",
+   "summary": "",
+   "score": 0.1278
   },
   {
    "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
@@ -246,15 +254,15 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-28T17:36:00+00:00",
    "summary": "Bitcoin Magazine Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record Bitcoin’s mining difficulty fell 5.94% to 126.67 trillion on Sunday, leaving it 14.6% below its 2025 close with one adjustment left before the year ends in Ja…",
-   "score": 0.145
+   "score": 0.1268
   },
   {
-   "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-   "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-   "source": "CoinDesk",
-   "published": "2026-12-29T05:10:02+00:00",
-   "summary": "",
-   "score": 0.1339
+   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+   "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-29T12:11:54+00:00",
+   "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+   "score": 0.1061
   },
   {
    "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
@@ -262,15 +270,23 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-28T16:03:41+00:00",
    "summary": "Bitcoin Magazine Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals Coinbase said a deposit processing bug let attackers take “a small amount” of its corporate cash on Christmas Day, while on-c…",
-   "score": 0.1135
+   "score": 0.0992
   },
   {
-   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+   "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+   "source": "CoinDesk",
+   "published": "2026-12-29T05:10:02+00:00",
+   "summary": "",
+   "score": 0.0936
+  },
+  {
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-29T22:12:43+00:00",
-   "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
-   "score": 0.1123
+   "published": "2026-12-31T10:25:50+00:00",
+   "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+   "score": 0.0828
   },
   {
    "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
@@ -278,15 +294,15 @@
    "source": "CoinDesk",
    "published": "2026-12-29T04:52:00+00:00",
    "summary": "",
-   "score": 0.1067
+   "score": 0.0746
   },
   {
-   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-28T01:41:23+00:00",
-   "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
-   "score": 0.0826
+   "published": "2026-12-29T22:12:43+00:00",
+   "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+   "score": 0.0628
   },
   {
    "title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
@@ -294,15 +310,7 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-28T14:04:14+00:00",
    "summary": "Bitcoin Magazine Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock Strategy (MSTR), the largest corporate holder of bitcoin, bought no bitcoin between Dec. 21 and Dec. 27 and spent $242.6 million buying back shares of its STRC prefe…",
-   "score": 0.0706
-  },
-  {
-   "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-   "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-   "source": "CoinDesk",
-   "published": "2026-12-26T17:30:00+00:00",
-   "summary": "",
-   "score": 0.0652
+   "score": 0.0617
   },
   {
    "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
@@ -310,23 +318,15 @@
    "source": "Bitcoin Magazine",
    "published": "2026-12-29T19:43:55+00:00",
    "summary": "Bitcoin Magazine Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks Judge Lorna G. Schofield gave the Commodity Futures Trading Commission seven days to comply, suspending approvals for contracts with daily trading volume above $1…",
-   "score": 0.0542
+   "score": 0.0473
   },
   {
-   "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-   "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-   "source": "CoinDesk",
-   "published": "2026-12-28T08:35:30+00:00",
-   "summary": "",
-   "score": 0.0509
-  },
-  {
-   "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "published": "2026-12-28T14:17:03+00:00",
-   "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
-   "score": 0.0453
+   "published": "2026-12-28T01:41:23+00:00",
+   "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+   "score": 0.0462
   }
  ]
 }
